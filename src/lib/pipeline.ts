@@ -60,7 +60,7 @@ export async function runLead(id: string, model?: ModelFn): Promise<Lead> {
       ]);
       await save({ emailStatus, webhookStatus });
     }
-    console.info(`[lead ${id}] ${lead.status}, tries ${gen.attempts.length}, flagged ${lead.flagged}, mobile ${maskPhone(lead.mobile)}`);
+    console.info(`[lead ${id}] ${lead.status}, tries ${gen.attempts.length}, flagged ${lead.flagged}, mobile ${maskPhone(lead.mobile)}, email ${lead.emailStatus}, webhook ${lead.webhookStatus}`);
   } catch (e) {
     const error = (e as Error).message;
     console.error(`[lead ${id}] error: ${error}`);
