@@ -61,6 +61,7 @@ async function kitTag(name: string, email: string) {
 export const resetKitCache = () => known.clear(); // for tests
 
 export async function sendDeliveryEmail(lead: Lead, pdfLink: string): Promise<string> {
+  if (!env.emailProviderKey && env.databaseUrl) return "not sent: no EMAIL_PROVIDER_KEY (the CRM sends it)"; // hosted: no disk to write to
   if (!env.emailProviderKey) { // no key yet: write the rendered email to a local outbox
     const dir = path.join(/*turbopackIgnore: true*/ process.cwd(), env.dataDir);
     await mkdir(dir, { recursive: true });

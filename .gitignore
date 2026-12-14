@@ -7,3 +7,6 @@ next-env.d.ts
 
 # Transcripts and notes from the paid course and mentorship calls stay on this computer
 knowledge/
+
+.vercel
+.env*
