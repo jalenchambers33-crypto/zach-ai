@@ -17,7 +17,7 @@ function tellLander(message: Record<string, unknown>) {
   window.parent.postMessage({ source: "zach-ai", ...message }, target);
 }
 
-export default function Quiz({ questions, consent, embed = false }: { questions: PublicQuestion[]; consent: ReactNode; embed?: boolean }) {
+export default function Quiz({ questions, consent, embed = false, confirmationUrl = "" }: { questions: PublicQuestion[]; consent: ReactNode; embed?: boolean; confirmationUrl?: string }) {
   const router = useRouter();
   const [step, setStep] = useState(embed ? 1 : 0); // the lander has its own intro, so the embed starts at question 1
   const [choices, setChoices] = useState<Record<number, number>>({});
@@ -61,6 +61,11 @@ export default function Quiz({ questions, consent, embed = false }: { questions:
       const res = await fetch("/api/submit", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ choices, written, ...form }) });
       const data = await res.json();
       if (res.ok) {
+        if (confirmationUrl) { // the guide still gets written; it reaches them through the CRM's email
+          if (embed) tellLander({ type: "confirm", url: confirmationUrl });
+          window.top === window ? window.location.assign(confirmationUrl) : setTimeout(() => window.location.assign(confirmationUrl), 1500);
+          return;
+        }
         const path = `/result/${data.id}?t=${encodeURIComponent(data.token)}`;
         if (embed) tellLander({ type: "done", path }); // the lander opens the guide as a full page
         return router.push(path); // and if it doesn't, the guide shows here

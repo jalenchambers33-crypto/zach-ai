@@ -30,6 +30,8 @@
       // From the second question on, bring the top of the questions back into view.
       if (started && frame.getBoundingClientRect().top < 0) frame.scrollIntoView({ behavior: "smooth", block: "start" });
       started = true;
+    } else if (d.type === "confirm" && typeof d.url === "string" && /^https:\/\//.test(d.url)) {
+      window.location.href = d.url; // the site owner's own confirmation page
     } else if (d.type === "done" && typeof d.path === "string" && /^\/result\/[\w-]+\?t=[\w%-]+$/.test(d.path)) {
       window.location.href = app + d.path;
     }

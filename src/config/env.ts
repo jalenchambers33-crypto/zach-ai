@@ -27,6 +27,8 @@ export const env = {
   get kitTriggerTag() { return v("KIT_TRIGGER_TAG", "2027 Scaling Guide"); },
 
   get databaseUrl() { return v("DATABASE_URL") || v("POSTGRES_URL"); }, // POSTGRES_URL: the name some hosts' database add-ons use
+  /** After submit, send people here (your own "check your email" page) instead of showing the guide. Empty = show the guide. */
+  get confirmationUrl() { const u = v("CONFIRMATION_URL"); return /^https:\/\//.test(u) ? u : ""; },
   get dataDir() { return v("DATA_DIR", ".data"); },
   get publicBaseUrl() { return v("PUBLIC_BASE_URL", "http://localhost:3100").replace(/\/+$/, ""); },
   get adminPassword() { return v("ADMIN_PASSWORD"); },
