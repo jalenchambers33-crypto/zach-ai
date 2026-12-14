@@ -1,0 +1,478 @@
+{
+  "_about": "Zach's teaching added after the brief, from mentorship class recordings (knowledge/notes). Merged into the brief's DATA by src/config/index.ts. data.json itself is unchanged.",
+  "action_needs": {
+    "_about": "What a lead must already have for an action to make sense: a store, ads running, or sales. Leads who don't have it never get that action.",
+    "B": {
+      "2": "ads",
+      "3": "ads"
+    },
+    "C": {
+      "0": "sales",
+      "1": "sales",
+      "2": "sales",
+      "3": "sales",
+      "4": "sales"
+    },
+    "D": {
+      "1": "ads",
+      "5": "ads"
+    },
+    "E": {
+      "0": "store",
+      "1": "sales",
+      "2": "store",
+      "4": "store"
+    },
+    "F": {
+      "0": "sales",
+      "2": "ads",
+      "3": "sales",
+      "4": "sales"
+    },
+    "S": {
+      "1": "ads",
+      "2": "ads",
+      "3": "sales"
+    }
+  },
+  "lessons": {
+    "A": [
+      "Zach keeps product research to five checks: deep desire, unique, visual and instant, in demand, and cheap shipping. Plenty of products that scale literally aren't perfect, so don't overcomplicate it.",
+      "Run the mute test. If you recorded the product and said absolutely nothing, would the buyer understand how it works and what problem it solves? Someone swallowing a supplement on camera fails it, so the buyer has more questions and the impulse buy is gone.",
+      "Don't sell what buyers already know where to buy. Nobody stops scrolling for a white t-shirt, because they know Amazon, Target and Walmart have it. Search the product on TikTok and sort by oldest. If it was trending back in 2022 or 2023, somebody probably already ran it up.",
+      "Zach likes to see someone running the same product for about 10 to 20 days, because nobody does that while burning money. Then check it's going viral for the right reason, with comments like where do I get this.",
+      "Impulse buys run up to about $100, maybe $150. Above that, buyers want more information, like they're buying a car. For anything big or heavy, get a real shipping quote from your supplier before you launch, not an estimate. Zach got burnt a couple of times skipping that.",
+      "Check the season before you run anything. Look at five years of Google Trends for the same yearly hump, and get in on the way up. Heated products do really well in Q4 and badly outside it.",
+      "A different mechanism isn't automatically a better one. The buyer has to believe that because of it they'll get the result faster or easier, or it has to give them new hope. If a competitor's mechanism is better, they still buy that one.",
+      "Your competition is the whole market, not just stores selling the same product. A product blowing up on TikTok Shop doesn't mean it will work on Meta, because Meta is an auction and the brands already spending there get the better customers.",
+      "Some products cause trouble after the sale. Zach calls anything electronic pretty sketchy, so ask the supplier for a video of it actually working. And if the version your supplier sells is missing the key mechanism every ad talks about, don't sell it, because chargebacks go way up.",
+      "Zach doesn't think supplements are the best place for a beginner. They fail the mute test, so they need stronger direct response skills, payment holds are common, and sourcing is risky. He says to run up a visual product first.",
+      "Recheck the competition four or seven days after a test ends. A market with three or four sellers at launch can have more by then, and that alone can explain why the test failed.",
+      "An emotion isn't a mechanism, and a feature only counts if the old solution doesn't already do it. Zach's test is to put yourself in the buyer's shoes and list what else gets them the same outcome. If those are easier or more believable than your product, skip it.",
+      "To check a mechanism is unique, Zach searches keywords around the problem in Facebook Ads Library and reads the 1 and 2 star reviews of what's already out there. If the same complaint keeps coming up and your product fixes it, buyers will care.",
+      "Some products solve a problem but have no deep desire. Nobody stops scrolling for a wrench or a sheet clip, because when they need one they just look it up on Amazon.",
+      "How long a product has been around matters less than how many sellers are in it now. Zach says the biggest problem he sees is people not checking Ads Library.",
+      "People on Facebook and Instagram are scrolling to unwind after school or work. They aren't in a buying mindset the way they are on Amazon or Walmart. Only a problem that's on the front of their mind all the time stops them mid-scroll and gets the click.",
+      "Give the deep desire search about 20 minutes. If you've dug longer than that and still can't find one, there probably isn't a deep desire there. Put yourself in the buyer's shoes, and if nothing comes, move on to the next product.",
+      "Read five-star reviews too, not only the bad ones. They show the desire, where and how people use the product, and the exact words they use. Save any review where a skeptical buyer was won over. One and two star reviews are for finding your edge.",
+      "Count your real cost before you price. Add the product, the shipping and the supplier's fee, because suppliers always take some kind of fee. Don't just grab the cheapest listing either. Cheap quality comes back as chargebacks and refunds.",
+      "The 4x to 5x markup is your cushion for later. As you scale, cost per purchase rises and ROAS falls, so a thin markup gets squeezed fast. Perceived value is what lets you charge that markup, and a product that looks cheap makes it hard.",
+      "Seasonal products have a launch window. Launch when Google Trends shows roughly 30 to 40 on the way up. Launch too early and you sit in the red for months. At the peak, sellers who started earlier have trained pixels and get the sales.",
+      "Seasonal demand won't carry a product on its own. You still need a unique mechanism. A tummy-hiding swimsuit still fails in summer, because buyers have seen it a million times. And don't guess the season. A product that looks like a spring item can spike in Q4."
+    ],
+    "B": [
+      "Most tests land dead break-even or a little under around day 3 or 4, and people cut them way too early. Near break-even, Zach uses the next three days to get it profitable. At $300 to $400 in the red, he kills it.",
+      "When a test sits near break-even, it's either the ads or the website. A CPC above $3 and a CTR around 1 percent point to the ads. An add to cart rate under 3 percent points to the website.",
+      "If different ads take turns spending, one ad one day and another the next, and the account stays around break-even, it's still the ads. Zach's answer is to launch more and better ads.",
+      "Use a new pixel for every product test, and don't test two products on one store. The add to cart data gets mixed, and you can't tell which product it came from.",
+      "After a failed test, Zach runs four checks: market, ads, price and offer. The market is the cause over 50 percent of the time, and the offer comes second. Write down what you missed so you don't repeat it.",
+      "Zach lets ads run at least two days, because day one metrics can be a little skewed. At low spend a couple of clicks can swing an ad's numbers a lot, so don't read too much into an ad that has barely spent.",
+      "With bundles, judge ads on ROAS, not cost per purchase. A $50 CPA looks bad against a break-even built on a $30 single, but if that ad is selling the $100 bundle it's still profitable. Zach cuts an ad when its ROAS is below break-even ROAS.",
+      "Don't spam test. Twenty ads at $200 a day means most get no spend and you learn nothing about them, or they all get a few dollars each and burn the budget with no purchases.",
+      "Leave the test audience broad. Your targeting happens at the creative level, through who the ad speaks to. Meta then works out who to show it to.",
+      "When a test sits near break-even, build around the ad taking most of the spend, not the one with the best ROAS on a little spend. If one ad spent $300 at 1.5 and another spent $20 at 3.0, follow the first. That's where your traffic comes from.",
+      "Round your break-even ROAS up. If the calculator says 1.33, use 1.4. Small fees and imperfect math add up. It's better to aim high than to scale hard on a number that leaves you less profitable than you think. Work it out for every bundle too.",
+      "Know your break-even CPA, meaning how much you can spend to get one customer. A $40 product with $10 in total costs leaves $30. If your margin leaves much less than that, the product is hard to get out of testing, because cost per purchase rises as you scale.",
+      "Recalculate break-even ROAS before any sale goes live. A discount cuts your margin, so it raises the ROAS you need just to break even. If you keep scaling a sale on your old numbers, it can look like a record month while you lose money."
+    ],
+    "C": [
+      "Usually only one angle works at the start. Scale on that one while you keep testing more angles underneath it, instead of waiting for it to slow down.",
+      "Once a product is validated, raise the budget right away instead of sitting at $150 a day, to at least $200. Around $500 to $1,000 a day is the time to start testing other countries like Canada and the UK.",
+      "When you're under target, you can't wait or click your way into scaling. Wait 48 to 72 hours and check again. Spend that time outside the ad account on better ads, a better offer or a better page. Those are the biggest levers on Meta now.",
+      "Most ads launch, take spend, plateau, then fall. A brand with only one working ad can sell for 10 or 15 days and then die. If a proven product slides because its ads are tired, don't cut the product. Feed it new creatives.",
+      "At about $300 to $500 a day in ad spend, launch at least six to eight new ads every three days. Make them new concepts with high intent, not junk volume. That way each new ad can take the spot of one that's dying without spreading spend too thin.",
+      "Check AOV before you trust a big day. A high ROAS that came from two large bundle orders isn't real momentum. Once buyers go back to the single unit, the day averages out. Real momentum is a good add to cart rate, CTR and CPC, with people buying like normal.",
+      "Plan stock once you're scaling steadily. Without stock, each order goes to the factory before it ships, and long waits bring chargebacks and payment holds. Confirm the factory has stock, buy about a week ahead, and plan for the worst case. You can sell more, but you can't unbuy stock.",
+      "For Q4, have something live and scaling before the sales start, ideally by about October 20th. Black Friday won't save a dead ad account. It multiplies one that already has momentum. The biggest way to lose Q4 is to scale too hard or on the wrong KPI."
+    ],
+    "D": [
+      "You can make up a concept, but you can't make up an angle. Angles are already out there in the market, and you have to find them. A good move is to take a concept that's already winning and put your own angle on it.",
+      "Every ad opens at a stage of awareness: with the product, a solution they've tried, the problem, or a story for someone unaware. Product aware is usually the easiest to crack. Unaware is the hardest.",
+      "When the account is stuck, study the one to three ads taking most of the spend: the message, how the mechanism is shown and the awareness stage. Start your next ads from what's working. Zach wants a hook rate above 30 percent.",
+      "When one avatar is working, dive really deep into it and test angles inside it. Zach only moves to new avatars when he needs more ads every week to keep up with fatigue, or when results start to slip.",
+      "Write the script from the customer's side. Meet them at what they already believe, often that this kind of product doesn't work, name the pain, then either change that belief or show the mechanism and the reason it works. Use the words and slang customers use, not proper English.",
+      "For beauty products like makeup, UGC does way better than AI voiceover. For most other products voiceover is fine. It depends on how buyers want to see the product.",
+      "Zach's checks for a good UGC ad: a hook that would pull you in even if you weren't in the market, a feel of a real person recommending it like a friend rather than the brand, a story tied in, and the mechanism explained. He sees story ads perform best.",
+      "Zach's emotional arc for a script: start in the pain, bring them up to new hope with the product and mechanism, then back down a little, because they're still not at their dream outcome. Too happy and they think they can fix it themselves.",
+      "Zach calls authority something really big. It can be a doctor, a peer with the same problem, a news feature, a study or a known name in the niche. When an ad wins, note what authority it used.",
+      "When you iterate a winner, change one thing at a time so you know what moved it: the hook first, then staying in the problem longer, explaining the mechanism differently, or a different kind of authority. Zach says it's more about the words being said than the B-roll.",
+      "After a test, Zach splits the core avatar into three sub-avatars and makes three image ads for each. Hitting one or two is usually enough to scale, and then he digs further into the winning one.",
+      "Always be doing research. Reddit, Amazon, the comments on your own ads and competitors' reviews show what buyers believe, what they've tried recently, and changes in the market that can become a new angle.",
+      "Before you write any ad, write down what you're testing: the concept, the desire, the angle and why you think it will work. If you don't know what you tested, you can't know why an ad worked or what to iterate on.",
+      "When you research, count how often each phrase comes up and copy strong emotional lines word for word. Upvotes and likes on a comment show how many people share that problem. One comment about not being able to sit on the deck became an angle about enjoying the deck again.",
+      "Do manual research even if you use AI. AI gives you the general pain. Real comments and reviews give you the specific causes and the buyer's own words, and that's how you can tell whether the AI is right about your customer.",
+      "Fact-check every claim in your copy, then read the final script out loud. A wrong fact makes buyers think you don't know your product, and they won't buy. Any line that doesn't roll off the tongue, or doesn't sound like your customer, needs a rewrite.",
+      "Hooks are easier to get right than the middle of the ad. Keep the body fast, switch clips every 3 to 5 seconds, and make each clip match the line being said. That keeps viewers from losing interest and scrolling away.",
+      "Don't let the offer come in halfway through the body. Someone seeing the product for the first time isn't ready for it. Build the product up and save the offer for the end. People click for the product, and the offer does its job once they land on the page.",
+      "When you hire UGC creators, never have them read a script word for word. Give them a few bullet points and let them say it their own way, in their own slang. A read script sounds robotic, and viewers assume the creator was just paid.",
+      "Heavy sale words in a headline, like free or 50% off, can get an ad restricted, especially in Q4 when review is tighter. If one headline keeps getting your ads restricted, remove it. It rarely makes a big difference."
+    ],
+    "E": [
+      "Match the page to the ad that's winning. If the top ad is about sensitive teeth, rebuild the images, benefits and reviews around that instead of listing every benefit. Zach starts with general copy, then switches around day 3 or 4.",
+      "Watch your own ad as if it's the first time and guess the price. If it makes buyers expect $40 and the page says $80, they bounce. Check competitors and Google for pricing, not Amazon, which is often close to your cost.",
+      "The offer is the biggest lever to get to scale. A plain buy 1, buy 2, buy 3 doesn't feel like the best deal. A free gift the buyer would want anyway does, because they can't get it free at Amazon or Walmart.",
+      "If the product needs a setup step before it works, explain it in the FAQ and in a short dropdown right under add to cart. Otherwise your inbox fills with it doesn't work emails.",
+      "A big drop from checkout to purchase is often shipping. Check every region is set up and paid shipping isn't on by accident, and add some social proof in checkout.",
+      "In the testing phase, undercutting competitors by about $5 is fine to get sales and train your pixel. If the market sells at $40, launch at $35, then price back up once the product is validated.",
+      "Test offers and price right after validation, always against the current page, and for at least 5 to 7 days so a good weekend doesn't fool you. If conversion is very low while the ads are strong, try dropping about $5. If it's very high, try raising $5 or $10.",
+      "Keep in-cart upsells around $15 or less, because nobody wants to make their cart expensive up front. Right after purchase, buyers will take a bigger upsell. Either way, the upsell should help them get the result easier or faster.",
+      "Don't put paragraphs on the store. Use bullet points or one to two sentences per section, so buyers can scan each part quickly. Read any AI-written copy before it goes live, because AI doesn't really know your pricing.",
+      "Test with free shipping only, so the shipping price doesn't lower conversion or muddy the test. Try paid shipping after you're out of testing, as a way to raise AOV, and split test it.",
+      "Hold off on express shipping while testing. It usually promises three to seven days. If your logistics aren't solid and orders take seven to ten days, customers get angry. Add express only once your supplier is connected and your shipping is in check.",
+      "Put the offer on your first product image, along with a plain line saying what the product does. A buyer should know what they get without scrolling. Anyone not convinced yet can scroll down to more reviews, UGC and how it works.",
+      "Show real people who look like your buyer. If your buyer is a woman around 40, she wants to land on the page and see another woman her age, not a drawing or someone who clearly isn't her.",
+      "Test on a standard product page, and save pre-landers for when you're scaling. A short reasons-why listicle suits products that cost more or need a little explaining. A long blog-style advertorial suits buyers who read before they buy and have already tried a lot.",
+      "For a sale, start early and lock everything in first. Run a Black Friday sale from early November so you have time to test, and finish every split test before the big weekend. Show the savings on the product page, cart and checkout, and use automatic discount codes.",
+      "Offers wear out. The offer that works in January is normally weaker by July, because the market gets more sophisticated and desires shift. Keep testing offers instead of assuming last season's still works."
+    ],
+    "F": [
+      "Fast expansion isn't something you do off the jump. Zach waits until the product is proven on Meta, with consistent 3K to 5K days for about 14 to 20 days in a row, then goes omni-channel as fast as possible.",
+      "Plenty of people won't buy straight from a Meta ad. They go to Google, Amazon or TikTok Shop, where they're comfortable buying. If you're not there, you paid for the impression and the click and lost the sale.",
+      "Each channel has a job. Amazon catches the buyers who leak away, Google catches people searching and stays consistent with little upkeep, and TikTok Shop and TikTok ads do the hard scaling. Zach sees Amazon searches go up when he raises his Meta budget.",
+      "With a one-time purchase product, new SKUs raise lifetime value. If you only profit from new customers, acquisition gets really expensive and margins slowly slip. Past buyers who see a new product from the same brand are likely to come back.",
+      "You can't run four platforms alone. Zach hired customer support and a video editor while he was still only on Meta, and a media buyer once uploading ads was eating his day. Before an email agency, set up the welcome, abandoned cart and abandoned checkout emails yourself.",
+      "You don't need a creative strategist, an email team or a landing page team until around 8K to 12K a day. Early on, don't dump money into hires.",
+      "Set up backups as soon as a product is working: a backup ad account and page, a backup payment processor, and enough cash. A frozen processor or a declined card on Meta can stop your scaling as hard as a ban. Only scale to what your cash allows.",
+      "Prepare support before a busy season. During Black Friday expect 3 to 10 times the usual tickets, and add help if you need it. Slow replies and slow shipping turn into chargebacks.",
+      "Start collecting emails as soon as you start scaling, so you have a list ready before big sales like Black Friday and Cyber Monday."
+    ],
+    "S": [
+      "If one platform slows down, you've got four more. It's unlikely every channel tanks on the same day, and other channels also protect you from an ad account ban on Meta.",
+      "Zach's view is that dropshipping is just a fulfillment model and ecom is the whole business. The goal is a brand that lasts past one product, not a store that dies with it.",
+      "Profit is the goal, not the revenue screenshot. A smaller day with real margin beats a bigger day that nets less. Revenue is a vanity number.",
+      "Chargebacks put your payments at risk. Too many can lead to a hold, where the processor keeps part of your pending money, or to a ban. A hold can freeze the cash you need to scale. Ship fast with tracking and answer customers quickly to keep chargebacks down."
+    ]
+  },
+  "replace_lessons": {},
+  "actions": {
+    "A": [
+      {
+        "text": "Do the mute test: watch a video of your product with the sound off and write down whether you'd know what it does and what problem it solves.",
+        "why": "Zach says a good product explains itself, so a buyer gets it with no talking.",
+        "funding": "any",
+        "time": "low"
+      },
+      {
+        "text": "Search your product on TikTok sorted by oldest. If it was trending in 2022 or 2023, write down what's different about yours, or move on.",
+        "why": "Zach says if it trended years ago, somebody probably already ran it up and buyers know where to get it.",
+        "funding": "any",
+        "time": "low"
+      },
+      {
+        "text": "Look up your product on Google Trends over five years and write down when its yearly hump starts.",
+        "why": "Zach checks the season first, and launches on the way up rather than at the peak.",
+        "funding": "any",
+        "time": "low"
+      },
+      {
+        "text": "Ask your supplier for a video of the exact version you'll sell, and check it has the feature every competitor ad talks about.",
+        "why": "Zach won't sell a version missing the key mechanism, because chargebacks go way up.",
+        "funding": "any",
+        "time": "low"
+      },
+      {
+        "text": "Write your real cost per order: product, shipping and supplier fee. Then send the product link to your supplier to confirm the true cost before you launch.",
+        "why": "Listed weights and prices are often wrong.",
+        "funding": "any",
+        "time": "any"
+      },
+      {
+        "text": "For any seasonal product, check five years of Google Trends and write down the month it usually climbs to about 30 to 40.",
+        "why": "That is your window to launch on the way up.",
+        "funding": "any",
+        "time": "any"
+      }
+    ],
+    "B": [
+      {
+        "text": "Write down your CPC, CTR, add to cart rate and conversion rate for your last test, and mark whether they point to the ads or the website.",
+        "why": "Zach says a test stuck near break-even is held back by either the ads or the website, and the numbers tell you which.",
+        "funding": "any",
+        "time": "low",
+        "needs": "ads"
+      },
+      {
+        "text": "Write down how far in the red you'd let a test go by day 3 or 4 before you kill it, and what you'll change if it's only near break-even.",
+        "why": "Zach extends a test sitting near break-even and kills one that's $300 to $400 in the red.",
+        "funding": "any",
+        "time": "low"
+      },
+      {
+        "text": "For your last failed test, write down which of the four checks let it down: market, ads, price or offer.",
+        "why": "Zach runs these four checks after every failed test so he doesn't make the same mistake twice.",
+        "funding": "any",
+        "time": "low",
+        "needs": "ads"
+      },
+      {
+        "text": "Work out break-even ROAS for your single unit and every bundle, round each one up, and write them on one page.",
+        "why": "A number that's slightly too low leads you to scale when you shouldn't.",
+        "funding": "any",
+        "time": "any"
+      },
+      {
+        "text": "Work out your break-even CPA by subtracting all your costs from your selling price. If it looks thin, rethink the price or bundles before you test.",
+        "why": "Too little room per customer makes a product hard to get out of testing.",
+        "funding": "any",
+        "time": "any"
+      }
+    ],
+    "D": [
+      {
+        "text": "List the one to three ads taking most of your spend and write each one's message, how it shows the mechanism and its awareness stage.",
+        "why": "Zach studies the ads Meta is already favoring before he makes new ones.",
+        "funding": "any",
+        "time": "low",
+        "needs": "ads"
+      },
+      {
+        "text": "Find three reviews of competitor products and write down what buyers believe doesn't work. Then write one hook that meets that belief.",
+        "why": "Zach meets buyers at the belief they already hold, then changes it or shows the mechanism.",
+        "funding": "any",
+        "time": "low"
+      },
+      {
+        "text": "Watch your best ad and mark it on Zach's four checks: a strong hook, a real person recommending it, a story, and the mechanism explained.",
+        "why": "Zach uses these checks to tell a good UGC ad from one that only looks good.",
+        "funding": "any",
+        "time": "low"
+      },
+      {
+        "text": "Write down the three sub-avatars under your core buyer, and what each one is afraid of.",
+        "why": "Zach tests three sub-avatars after a test, because talking to one specific person converts.",
+        "funding": "any",
+        "time": "low"
+      },
+      {
+        "text": "Read 30 comments or reviews about your product's problem, tally the phrases that repeat, and copy the three strongest lines word for word.",
+        "why": "The buyer's own words make the strongest hooks and angles.",
+        "funding": "any",
+        "time": "any"
+      },
+      {
+        "text": "Read your next script out loud and fact-check every claim before it goes to an editor or voice tool.",
+        "why": "One wrong fact can lose the buyer's trust.",
+        "funding": "any",
+        "time": "any"
+      }
+    ],
+    "E": [
+      {
+        "text": "Read your product page and cross out anything that doesn't match the angle of your best ad.",
+        "why": "Zach rebuilds the page around the winning angle so the buyer feels spoken to.",
+        "funding": "any",
+        "time": "low",
+        "needs": "ads"
+      },
+      {
+        "text": "Write down the price your ad makes a buyer expect, then compare it with your page price and two direct competitors.",
+        "why": "Zach says a low add to cart rate often means the product doesn't look worth the price.",
+        "funding": "any",
+        "time": "low",
+        "needs": "store"
+      },
+      {
+        "text": "Pick one offer or price change and plan to run it against your current page for at least 5 to 7 days.",
+        "why": "Zach tests offers against the control for a full week so a good weekend doesn't fool him.",
+        "funding": "any",
+        "time": "low",
+        "needs": "sales"
+      },
+      {
+        "text": "Rewrite every paragraph on your product page as bullets or one to two sentences.",
+        "why": "Buyers scan, they don't read blocks of text.",
+        "funding": "any",
+        "time": "low",
+        "needs": "store"
+      }
+    ],
+    "F": [
+      {
+        "text": "Count your days in a row at 3K to 5K. Hold off on new channels until you've had about 14 to 20 of them.",
+        "why": "Zach only goes omni-channel once a product is proven on Meta.",
+        "funding": "any",
+        "time": "low",
+        "needs": "sales"
+      },
+      {
+        "text": "Write down one new product your past buyers would come back for.",
+        "why": "Zach says new SKUs raise lifetime value when the first product is a one-time purchase.",
+        "funding": "any",
+        "time": "low",
+        "needs": "sales"
+      },
+      {
+        "text": "Write down how much cash you'd have to keep ads running if your payment processor held part of your money for a month.",
+        "why": "Running out of cash can stop scaling as hard as a ban.",
+        "funding": "any",
+        "time": "any"
+      },
+      {
+        "text": "Set up email collection on your store now so you have a list before your first big sale.",
+        "why": "A list built early gives you sales without paying for every click.",
+        "funding": "any",
+        "time": "low",
+        "needs": "store"
+      }
+    ],
+    "C": [
+      {
+        "text": "If you're under target, write three fixes for this week outside the ad account: one new ad, one offer change and one page change.",
+        "why": "Waiting and clicking buttons won't get you back to scaling.",
+        "funding": "any",
+        "time": "any",
+        "needs": "ads"
+      },
+      {
+        "text": "Set a launch rhythm on paper: how many new ads go live every three days and who makes them.",
+        "why": "Tired ads need replacements ready before they die.",
+        "funding": "test",
+        "time": "high",
+        "needs": "ads"
+      },
+      {
+        "text": "Before you raise a budget after a strong day, compare that day's AOV with your normal AOV.",
+        "why": "A couple of big orders can fake momentum.",
+        "funding": "any",
+        "time": "low",
+        "needs": "sales"
+      },
+      {
+        "text": "Ask your supplier how long the factory takes to make and ship your product, and whether they have stock right now.",
+        "why": "You need that lead time to order stock before you run out.",
+        "funding": "any",
+        "time": "low",
+        "needs": "sales"
+      }
+    ],
+    "S": [
+      {
+        "text": "Check how many chargebacks you've had and how long your orders take to arrive. If either is climbing, fix shipping and support first.",
+        "why": "Chargebacks can freeze the money you need to grow.",
+        "funding": "any",
+        "time": "low",
+        "needs": "sales"
+      }
+    ]
+  },
+  "replace_actions": {},
+  "examples": [
+    {
+      "name": "pool cleaner",
+      "letters": [
+        "A"
+      ],
+      "text": "Zach looked at a pool cleaner for above-ground pools. The problem is real, but it's so heavy to ship that you'd have to sell it for around $500 to $600 to make a margin, and nobody pays that for a pool cleaner."
+    },
+    {
+      "name": "spanish ads",
+      "letters": [
+        "A",
+        "D"
+      ],
+      "text": "Zach never sells a product whose ads are all in Spanish. If he can't understand the ads, he can't make his own around it once the test is over."
+    },
+    {
+      "name": "monday quote",
+      "letters": [
+        "A"
+      ],
+      "text": "Zach's warning on shipping quotes: picture launching on a Saturday, then hearing from the supplier on Monday that the product costs you $70 and you're selling it for $100. He says that's never a position you want to be in."
+    },
+    {
+      "name": "heated food tray",
+      "letters": [
+        "A"
+      ],
+      "text": "A heated food tray works in Q4 because Thanksgiving and Christmas mean family gatherings, and the host wants food warm all day without using the oven. Zach wouldn't run it in summer."
+    },
+    {
+      "name": "last product",
+      "letters": [
+        "B",
+        "D"
+      ],
+      "text": "Zach's last product went profitable, profitable, then break-even. The ads he launched with weren't good, so on day 3 he planned his own and launched them on day 4. He fixed the ads instead of cutting the product."
+    },
+    {
+      "name": "ads not site",
+      "letters": [
+        "B",
+        "E"
+      ],
+      "text": "On Zach's current brand the site was converting really well while CPC and CTR were bad. That told him the problem was the ads, so that's where he put the work instead of the store."
+    },
+    {
+      "name": "vacuum belief",
+      "letters": [
+        "D"
+      ],
+      "text": "Zach's example: reviews of competitor vacuums say they get caught on thick carpet. He'd open on that belief, then show the mechanism that makes his glide and the reason it works."
+    },
+    {
+      "name": "one sub avatar",
+      "letters": [
+        "D",
+        "C"
+      ],
+      "text": "On his current brand Zach targets one sub avatar and tests many angles inside it, instead of spreading across everyone."
+    },
+    {
+      "name": "mom on google",
+      "letters": [
+        "F",
+        "S"
+      ],
+      "text": "Zach's mom is skeptical of ads. When she sees a product on Meta, she looks it up on Google instead of buying from the ad. If you're only on Meta, that sale leaks away."
+    },
+    {
+      "name": "spamming creators",
+      "letters": [
+        "F"
+      ],
+      "text": "Early on Zach messaged every TikTok Shop creator he could find. It didn't work, because they didn't know his market. Creators who've had the problem themselves sound real."
+    },
+    {
+      "name": "meta swings",
+      "letters": [
+        "F",
+        "S",
+        "C"
+      ],
+      "text": "Zach has had about 25 percent margins for two weeks, then a week where they fell to around 10 or even 5. That's why he doesn't want all his revenue coming from Meta."
+    },
+    {
+      "name": "memory book",
+      "letters": [
+        "A"
+      ],
+      "text": "Zach's take on a school memory book: missing memories is an emotion, not a mechanism, and pockets are something scrapbooks already have. The real mechanism is that you don't have to make the scrapbook, you just add pictures."
+    },
+    {
+      "name": "resistance band",
+      "letters": [
+        "A"
+      ],
+      "text": "Zach skipped a resistance band with foot straps. It's an old product with low perceived value, the mechanism isn't enough to make a buyer believe she'll get the result, and the market is super competitive."
+    },
+    {
+      "name": "flea collar avatars",
+      "letters": [
+        "D"
+      ],
+      "text": "For a flea collar, the protective dog parent splits three ways: a busy young owner afraid of an apartment infestation, an outdoor owner afraid of bringing ticks home, and a family mom afraid of fleas reaching her kids and her new couch. Same desire, three different angles."
+    }
+  ],
+  "voice_quotes": [
+    "So if you record this product and say absolutely nothing, the customer will understand how it works",
+    "you want to make sure the products are going viral for the right reason, right?",
+    "Like you don't want to reinvent the wheel here.",
+    "a lot of times you're possibly just throwing away winning products.",
+    "normally at the start I'll use pretty general copy just because I don't know what's going to work.",
+    "If you have an avatar that's working, just dive really, really deep into that one.",
+    "Meta can be super bipolar sometimes.",
+    "So if one platform slows down, you got four more, right?",
+    "So like, I always try to like win categories."
+  ],
+  "_sources": "Class recordings. Zach, named by students: product criteria, PR, Q4 pr call, Optimization Student Call, fast expansion, What to do if a product test fails, Creative Strategy, Market sophitication. Speaker not named, so nothing from them is credited to Zach or quoted: concepts_angles_and_levels_of_awareness, Makret_sophstication, Unique Product in a proven market, video_ads, live pr, What to do after the testing phase. Notes and timestamps in knowledge/notes. Course lessons from BrandBuilt on Whop (Zach), 44 lessons without the call recordings: captions in knowledge/course-transcripts, notes in knowledge/course-notes."
+}

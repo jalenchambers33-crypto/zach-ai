@@ -1,0 +1,1624 @@
+{
+  "letters": {
+    "A": {
+      "label": "Picking products",
+      "max": 4,
+      "route": "Start with the product. Before you spend on ads, check it against Zach's list: a deep desire, a visible result, light and cheap to ship, a 4x to 5x markup, and one to three real competitors.",
+      "held_back": [
+        "Zach's live product research process on Cal Data and the filters he uses",
+        "His market research doc and the prompt he runs it with"
+      ]
+    },
+    "B": {
+      "label": "Testing and numbers",
+      "max": 4,
+      "route": "Fix how you read a test. Give each product at least 3 days at $150 a day, judge it on 3 or 7 day data, and know your break-even ROAS before you touch a budget.",
+      "held_back": [
+        "The setting by setting build of Zach's test campaign",
+        "The 7 day ad labels and where each ad goes after the test"
+      ]
+    },
+    "C": {
+      "label": "Scaling",
+      "max": 4,
+      "route": "Slow your jumps and only scale above break-even. The bigger the budget, the smaller the jump.",
+      "held_back": [
+        "The exact build of Zach's scaling campaign and its budgets",
+        "The zombie campaign and the fast scaling tactics"
+      ]
+    },
+    "D": {
+      "label": "Ads and angles",
+      "max": 3,
+      "route": "Fix the ad before anything else. Start from the angle, the reason to buy, and test it with Zach's marksman test.",
+      "held_back": [
+        "Zach's swipe process for turning a winning ad into your own script",
+        "How he builds voiceover ads and image ads"
+      ]
+    },
+    "E": {
+      "label": "Store and offer",
+      "max": 3,
+      "route": "Fix the top of the page first. Put about 90 percent of your effort above the fold: the offer, the product images and social proof.",
+      "held_back": [
+        "How to build a strong offer",
+        "How Zach rebuilds a competitor's store layout"
+      ]
+    },
+    "F": {
+      "label": "Next move after a win",
+      "max": 3,
+      "route": "Protect the win before you push it harder. Build a way to make new ads, add channels once you reach about 3K to 5K a day, and change something real about the product.",
+      "held_back": [
+        "How to expand to Amazon, Google, TikTok Shop and TikTok ads",
+        "How to build the creator army and the creative team"
+      ]
+    },
+    "S": {
+      "label": "Solid base",
+      "max": 0,
+      "route": "You already do most of what Zach teaches. The gap is the next level: what to build around a winner so it lasts past the first big month.",
+      "held_back": [
+        "A personal look at your store and your ads",
+        "The full campaign builds for scaling past 2K a day"
+      ]
+    }
+  },
+  "tie_order": [
+    "B",
+    "C",
+    "A",
+    "D",
+    "E",
+    "F"
+  ],
+  "scoring": {
+    "secondary_min_ratio": 0.4,
+    "solid_base_ratio_below": 0.2,
+    "solid_base_if_strengths_at_least": 5,
+    "solid_base_if_strengths_ratio_below": 0.4,
+    "strong_min": 0.6,
+    "clear_min": 0.4,
+    "scored_questions": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ]
+  },
+  "questions": [
+    {
+      "n": 1,
+      "group": "build",
+      "text": "Where are you right now with finding a winning product?",
+      "help": "Daily sales means the sales you make in one day.",
+      "written": false,
+      "max_chars": null,
+      "options": [
+        {
+          "index": 0,
+          "text": "I have not launched a product yet",
+          "letter": null,
+          "fact": "You have not launched a product yet.",
+          "strength": null
+        },
+        {
+          "index": 1,
+          "text": "I have launched products and none have worked yet",
+          "letter": "A",
+          "fact": "You have launched products and none of them have worked yet.",
+          "strength": null
+        },
+        {
+          "index": 2,
+          "text": "A product worked for a short time, then it died",
+          "letter": "F",
+          "fact": "A product of yours worked for a short time and then died.",
+          "strength": null
+        },
+        {
+          "index": 3,
+          "text": "A product sells but my daily sales are stuck",
+          "letter": "C",
+          "fact": "You have a product that sells, but your daily sales are stuck.",
+          "strength": null
+        },
+        {
+          "index": 4,
+          "text": "My store sells steadily and I want to push further",
+          "letter": null,
+          "fact": "Your store sells steadily and you want to push further.",
+          "strength": null
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "group": "build",
+      "text": "Which part of finding, testing and scaling a winner is hardest for you right now?",
+      "help": "Pick the one that costs you the most time or money.",
+      "written": false,
+      "max_chars": null,
+      "options": [
+        {
+          "index": 0,
+          "text": "Picking a product that can win",
+          "letter": "A",
+          "fact": "The hardest part for you right now is picking a product that can win.",
+          "strength": null
+        },
+        {
+          "index": 1,
+          "text": "Knowing how much to spend and when to turn something off",
+          "letter": "B",
+          "fact": "The hardest part for you right now is knowing how much to spend and when to turn something off.",
+          "strength": null
+        },
+        {
+          "index": 2,
+          "text": "Knowing when and how much to raise the budget",
+          "letter": "C",
+          "fact": "The hardest part for you right now is knowing when and how much to raise the budget.",
+          "strength": null
+        },
+        {
+          "index": 3,
+          "text": "Making ads that get people to buy",
+          "letter": "D",
+          "fact": "The hardest part for you right now is making ads that get people to buy.",
+          "strength": null
+        },
+        {
+          "index": 4,
+          "text": "Getting store visitors to buy",
+          "letter": "E",
+          "fact": "The hardest part for you right now is getting store visitors to buy.",
+          "strength": null
+        },
+        {
+          "index": 5,
+          "text": "Keeping a winner going once it works",
+          "letter": "F",
+          "fact": "The hardest part for you right now is keeping a winner going once it works.",
+          "strength": null
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "group": "build",
+      "text": "How do you pick a product to test?",
+      "help": "A product research tool is a site like Cal Data that shows what is selling.",
+      "written": false,
+      "max_chars": null,
+      "options": [
+        {
+          "index": 0,
+          "text": "I pick what I like or what seems like a good idea",
+          "letter": "A",
+          "fact": "You pick products based on what you like or what seems like a good idea.",
+          "strength": null
+        },
+        {
+          "index": 1,
+          "text": "I take the top sellers on a product research tool",
+          "letter": "A",
+          "fact": "You pick products from the top sellers on a product research tool.",
+          "strength": null
+        },
+        {
+          "index": 2,
+          "text": "I copy a product a store has been running for a month or more",
+          "letter": "A",
+          "fact": "You copy products that other stores have already run for a month or more.",
+          "strength": null
+        },
+        {
+          "index": 3,
+          "text": "I check a short list first, such as what the buyer wants, shipping weight and how many competitors run it",
+          "letter": null,
+          "fact": "You check what the buyer wants, the shipping weight and the competition before you pick a product.",
+          "strength": "You check the buyer's desire, the weight and the competition before you pick a product. That is the base of how Zach picks."
+        },
+        {
+          "index": 4,
+          "text": "I do not have a steady method yet",
+          "letter": "A",
+          "fact": "You do not have a steady method for picking products yet.",
+          "strength": null
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "group": "build",
+      "text": "How long do you let a test run before you decide?",
+      "help": "A test is the first days you spend on ads to see if a product sells.",
+      "written": false,
+      "max_chars": null,
+      "options": [
+        {
+          "index": 0,
+          "text": "I decide after the first day",
+          "letter": "B",
+          "fact": "You decide on a product after the first day.",
+          "strength": null
+        },
+        {
+          "index": 1,
+          "text": "At least 3 days, looking at spend and sales",
+          "letter": null,
+          "fact": "You give a test at least 3 days before you decide.",
+          "strength": "You give a test at least 3 days before you decide. Day one numbers tell you almost nothing, and you already know that."
+        },
+        {
+          "index": 2,
+          "text": "A full week or more",
+          "letter": null,
+          "fact": "You give a test a full week or more.",
+          "strength": null
+        },
+        {
+          "index": 3,
+          "text": "I keep it running for weeks and hope it improves",
+          "letter": "B",
+          "fact": "You keep a weak test running for weeks and hope it improves.",
+          "strength": null
+        },
+        {
+          "index": 4,
+          "text": "I raise the budget as soon as I see a sale or two",
+          "letter": "C",
+          "fact": "You raise the budget as soon as you see a sale or two.",
+          "strength": null
+        },
+        {
+          "index": 5,
+          "text": "I am not sure how long to wait",
+          "letter": "B",
+          "fact": "You are not sure how long to let a test run.",
+          "strength": null
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "group": "build",
+      "text": "How do you know if your numbers are good?",
+      "help": "ROAS is the dollars of sales you get for each dollar spent on ads. Break-even ROAS is the point where you make no profit.",
+      "written": false,
+      "max_chars": null,
+      "options": [
+        {
+          "index": 0,
+          "text": "I look at total sales",
+          "letter": "B",
+          "fact": "You judge your numbers by total sales.",
+          "strength": null
+        },
+        {
+          "index": 1,
+          "text": "I look at ROAS but I am not sure what number is good",
+          "letter": "B",
+          "fact": "You look at ROAS but are not sure what number is good.",
+          "strength": null
+        },
+        {
+          "index": 2,
+          "text": "I know my break-even ROAS and the number I aim for",
+          "letter": null,
+          "fact": "You know your break-even ROAS and the number you aim for.",
+          "strength": "You know your break-even ROAS and your target, and everything Zach teaches about testing and scaling starts from that number."
+        },
+        {
+          "index": 3,
+          "text": "I track sales but not what the average customer spends per order",
+          "letter": "E",
+          "fact": "You track sales but not what the average customer spends per order.",
+          "strength": null
+        },
+        {
+          "index": 4,
+          "text": "I check one day at a time",
+          "letter": "B",
+          "fact": "You check your numbers one day at a time.",
+          "strength": null
+        },
+        {
+          "index": 5,
+          "text": "I am not sure what to look at",
+          "letter": "B",
+          "fact": "You are not sure which numbers to look at.",
+          "strength": null
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "group": "build",
+      "text": "When your numbers move, how do you change your budget?",
+      "help": "Budget here means what you spend on ads each day.",
+      "written": false,
+      "max_chars": null,
+      "options": [
+        {
+          "index": 0,
+          "text": "I raise it a lot in one jump when a day goes well",
+          "letter": "C",
+          "fact": "You raise your budget a lot in one jump when a day goes well.",
+          "strength": null
+        },
+        {
+          "index": 1,
+          "text": "I raise it a little every day",
+          "letter": "C",
+          "fact": "You raise your budget a little every day.",
+          "strength": null
+        },
+        {
+          "index": 2,
+          "text": "I wait 2 to 3 good days, then raise it by a set percent",
+          "letter": null,
+          "fact": "You wait for 2 to 3 good days and raise the budget by a set percent.",
+          "strength": "You wait for a few good days and raise the budget by a set percent. That is how Zach does it."
+        },
+        {
+          "index": 3,
+          "text": "I cut or turn off ads the first day the numbers dip",
+          "letter": "B",
+          "fact": "You cut budget or turn off ads the first day the numbers dip.",
+          "strength": null
+        },
+        {
+          "index": 4,
+          "text": "I do not raise it because I am afraid of losing money",
+          "letter": "C",
+          "fact": "You do not raise your budget because you are afraid of losing money.",
+          "strength": null
+        },
+        {
+          "index": 5,
+          "text": "I have not had a profitable product yet",
+          "letter": null,
+          "fact": "You have not had a profitable product yet.",
+          "strength": null
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "group": "build",
+      "text": "What kind of ads do you run?",
+      "help": "An angle is the reason a buyer should buy.",
+      "written": false,
+      "max_chars": null,
+      "options": [
+        {
+          "index": 0,
+          "text": "Mostly ads I copied from other stores, with none of my own",
+          "letter": "D",
+          "fact": "Most of your ads are copied from other stores and none are your own.",
+          "strength": null
+        },
+        {
+          "index": 1,
+          "text": "Ads I made without picking an angle first",
+          "letter": "D",
+          "fact": "You make ads without picking an angle first.",
+          "strength": null
+        },
+        {
+          "index": 2,
+          "text": "Ads built around one clear angle for one type of buyer",
+          "letter": null,
+          "fact": "Your ads are built around one clear angle for one type of buyer.",
+          "strength": "Your ads are built around one clear angle for one type of buyer. If you try to target everybody, you're really targeting nobody, and you're not doing that."
+        },
+        {
+          "index": 3,
+          "text": "One ad that worked and nothing new since",
+          "letter": "D",
+          "fact": "You have one ad that worked and nothing new since.",
+          "strength": null
+        },
+        {
+          "index": 4,
+          "text": "I do not run ads yet",
+          "letter": null,
+          "fact": "You do not run ads yet.",
+          "strength": null
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "group": "build",
+      "text": "How often do you add new ads?",
+      "help": null,
+      "written": false,
+      "max_chars": null,
+      "options": [
+        {
+          "index": 0,
+          "text": "Almost never",
+          "letter": "D",
+          "fact": "You almost never add new ads.",
+          "strength": null
+        },
+        {
+          "index": 1,
+          "text": "Only when my ads stop working",
+          "letter": "D",
+          "fact": "You only add new ads when your ads stop working.",
+          "strength": null
+        },
+        {
+          "index": 2,
+          "text": "Every few days, with new ideas to test",
+          "letter": null,
+          "fact": "You add new ads every few days with new ideas to test.",
+          "strength": "You add new ads every few days with new ideas to test. A new winning ad is what scales an account, so that habit pays you."
+        },
+        {
+          "index": 3,
+          "text": "I add many ads with no plan for what each one tests",
+          "letter": "D",
+          "fact": "You add many ads with no plan for what each one tests.",
+          "strength": null
+        },
+        {
+          "index": 4,
+          "text": "I do not run ads yet",
+          "letter": null,
+          "fact": "You do not run ads yet.",
+          "strength": null
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "group": "build",
+      "text": "When someone lands on your product page, what do they see?",
+      "help": "Pick the one that sounds most like your page.",
+      "written": false,
+      "max_chars": null,
+      "options": [
+        {
+          "index": 0,
+          "text": "One product at one price",
+          "letter": "E",
+          "fact": "Your product page sells one product at one price.",
+          "strength": null
+        },
+        {
+          "index": 1,
+          "text": "Mostly a discount",
+          "letter": "E",
+          "fact": "Your product page leans mostly on a discount.",
+          "strength": null
+        },
+        {
+          "index": 2,
+          "text": "Bundles or free gifts that make buyers add more to the order",
+          "letter": null,
+          "fact": "Your product page uses bundles or free gifts to raise the order size.",
+          "strength": "Your product page uses bundles or free gifts to raise the order size. That is how Zach lifts average order value."
+        },
+        {
+          "index": 3,
+          "text": "Few or no reviews and product photos",
+          "letter": "E",
+          "fact": "Your product page has few or no reviews and product photos.",
+          "strength": null
+        },
+        {
+          "index": 4,
+          "text": "They leave and I'm not sure why",
+          "letter": "E",
+          "fact": "You are not sure why visitors leave without buying.",
+          "strength": null
+        },
+        {
+          "index": 5,
+          "text": "I do not have a store yet",
+          "letter": null,
+          "fact": "You do not have a store yet.",
+          "strength": null
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "group": "build",
+      "text": "Once you find a winner, what's your plan to keep it scaling?",
+      "help": null,
+      "written": false,
+      "max_chars": null,
+      "options": [
+        {
+          "index": 0,
+          "text": "Ride it until it dies, then start over",
+          "letter": "F",
+          "fact": "Your plan for a winner is to ride it until it dies, then start over.",
+          "strength": null
+        },
+        {
+          "index": 1,
+          "text": "Have a backup product ready",
+          "letter": null,
+          "fact": "You plan to have a backup product ready.",
+          "strength": "You plan to have a backup product ready, so one dying product doesn't end the business."
+        },
+        {
+          "index": 2,
+          "text": "Add channels like Google, Amazon or TikTok",
+          "letter": null,
+          "fact": "You plan to add channels like Google, Amazon or TikTok.",
+          "strength": "You plan to add channels like Google, Amazon or TikTok, which protects you from a bad day on Meta."
+        },
+        {
+          "index": 3,
+          "text": "I haven't thought that far",
+          "letter": "F",
+          "fact": "You haven't thought about how to keep a winner scaling.",
+          "strength": null
+        },
+        {
+          "index": 4,
+          "text": "I do it all myself, so I'd have little time",
+          "letter": "F",
+          "fact": "You do everything yourself and would have little time to keep a winner going.",
+          "strength": null
+        },
+        {
+          "index": 5,
+          "text": "I don't have a winner yet",
+          "letter": "A",
+          "fact": "You do not have a winning product yet.",
+          "strength": null
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "group": "build",
+      "text": "In one or two sentences, what is the most frustrating thing about your store right now?",
+      "help": "Optional. Skip it if you want.",
+      "written": true,
+      "max_chars": 300,
+      "options": []
+    },
+    {
+      "n": 12,
+      "group": "qualify",
+      "text": "How long have you been in dropshipping?",
+      "help": null,
+      "written": false,
+      "max_chars": null,
+      "options": [
+        {
+          "index": 0,
+          "text": "I have not started yet",
+          "letter": null,
+          "fact": null,
+          "strength": null
+        },
+        {
+          "index": 1,
+          "text": "Under 3 months",
+          "letter": null,
+          "fact": null,
+          "strength": null
+        },
+        {
+          "index": 2,
+          "text": "3 to 12 months",
+          "letter": null,
+          "fact": null,
+          "strength": null
+        },
+        {
+          "index": 3,
+          "text": "1 to 2 years",
+          "letter": null,
+          "fact": null,
+          "strength": null
+        },
+        {
+          "index": 4,
+          "text": "More than 2 years",
+          "letter": null,
+          "fact": null,
+          "strength": null
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "group": "qualify",
+      "text": "How much can you put toward ads in the next 30 days?",
+      "help": "Choose the closest range. There is no wrong answer.",
+      "written": false,
+      "max_chars": null,
+      "options": [
+        {
+          "index": 0,
+          "text": "Nothing right now",
+          "letter": null,
+          "fact": null,
+          "strength": null
+        },
+        {
+          "index": 1,
+          "text": "Under $500",
+          "letter": null,
+          "fact": null,
+          "strength": null
+        },
+        {
+          "index": 2,
+          "text": "$500 to $2,000",
+          "letter": null,
+          "fact": null,
+          "strength": null
+        },
+        {
+          "index": 3,
+          "text": "$2,000 to $5,000",
+          "letter": null,
+          "fact": null,
+          "strength": null
+        },
+        {
+          "index": 4,
+          "text": "More than $5,000",
+          "letter": null,
+          "fact": null,
+          "strength": null
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "group": "qualify",
+      "text": "How many hours a week can you work on your store?",
+      "help": null,
+      "written": false,
+      "max_chars": null,
+      "options": [
+        {
+          "index": 0,
+          "text": "Under 5",
+          "letter": null,
+          "fact": null,
+          "strength": null
+        },
+        {
+          "index": 1,
+          "text": "5 to 10",
+          "letter": null,
+          "fact": null,
+          "strength": null
+        },
+        {
+          "index": 2,
+          "text": "10 to 20",
+          "letter": null,
+          "fact": null,
+          "strength": null
+        },
+        {
+          "index": 3,
+          "text": "20 to 40",
+          "letter": null,
+          "fact": null,
+          "strength": null
+        },
+        {
+          "index": 4,
+          "text": "More than 40",
+          "letter": null,
+          "fact": null,
+          "strength": null
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "group": "qualify",
+      "text": "If Zach AI's 2027 roadmap showed you a clear path, how ready are you to work with someone on it?",
+      "help": null,
+      "written": false,
+      "max_chars": null,
+      "options": [
+        {
+          "index": 0,
+          "text": "Ready to start now",
+          "letter": null,
+          "fact": null,
+          "strength": null
+        },
+        {
+          "index": 1,
+          "text": "Within the next 30 days",
+          "letter": null,
+          "fact": null,
+          "strength": null
+        },
+        {
+          "index": 2,
+          "text": "Just learning for now",
+          "letter": null,
+          "fact": null,
+          "strength": null
+        },
+        {
+          "index": 3,
+          "text": "Not sure",
+          "letter": null,
+          "fact": null,
+          "strength": null
+        }
+      ]
+    }
+  ],
+  "actions": {
+    "A": [
+      {
+        "text": "Pick one product you are considering and write down the deep desire behind it in one sentence. Then write whether a buyer would say I need this or I want this.",
+        "why": "Zach says a winning product starts with a deep desire, and without it cold traffic does not impulse buy.",
+        "funding": "any",
+        "time": "low"
+      },
+      {
+        "text": "Check the weight and size of the product. If it is over 3 kg, drop it, and aim for 1 to 2 kg or less.",
+        "why": "Shipping from China is charged on size plus weight, and Zach calls 3 kg the absolute maximum.",
+        "funding": "any",
+        "time": "low"
+      },
+      {
+        "text": "Work out your markup by dividing your selling price by your cost of goods. If it is under 4x, find out if you can raise the price or pick another product.",
+        "why": "Zach wants a 4x to 5x markup because a bigger markup gives a lower break-even ROAS, and that is what makes scaling possible.",
+        "funding": "any",
+        "time": "low"
+      },
+      {
+        "text": "Search three to five keywords in Facebook Ads Library with inactive ads turned on, and count only real competitors, meaning branded stores with offers. Aim for one to three, none running much longer than 20 days.",
+        "why": "Meta is an auction, and a competitor with 150 days of history and a large spend gets the customer before a new brand at $150 a day.",
+        "funding": "any",
+        "time": "any"
+      },
+      {
+        "text": "Ask whether the product shows its result with no talking. If a buyer can't see it work in a few seconds, look for a more visual product.",
+        "why": "Zach says when the buyer sees it work, skepticism drops, and if the customer believes the product works, they will buy.",
+        "funding": "any",
+        "time": "low"
+      },
+      {
+        "text": "Build a short list of products using these checks and spend nothing on ads until one passes them all.",
+        "why": "Zach says to do the deep market research after the product proves itself, not before.",
+        "funding": "none",
+        "time": "any"
+      }
+    ],
+    "B": [
+      {
+        "text": "Work out your break-even ROAS with a break-even ROAS calculator, using your selling price and cost of goods. Write it down, then write the number one full point above it.",
+        "why": "Zach wants a break-even of about 1.2 to 1.4, and about a full point above it before he scales.",
+        "funding": "any",
+        "time": "low"
+      },
+      {
+        "text": "Write one rule on a note: no product gets judged before day 3, and no ad gets judged on one day.",
+        "why": "Day one numbers mean absolutely nothing, and Meta reports with a lag, so same day ROAS isn't finished until the next day.",
+        "funding": "any",
+        "time": "low"
+      },
+      {
+        "text": "Open your last test and look at the 3 or 7 day click data instead of one day. If you cut it on a day one or day two number, write down what it did on day 3.",
+        "why": "Zach's own winner had a bad day two and a strong day three, and he says killing it early would have cost him the product.",
+        "funding": "any",
+        "time": "any"
+      },
+      {
+        "text": "Turn off any minimum spend you have set on an ad.",
+        "why": "Zach tested minimum spend. Ads that were going to fail still failed and ads that were going to work worked either way.",
+        "funding": "any",
+        "time": "low"
+      },
+      {
+        "text": "Plan your next test at $150 a day for at least 3 days, with 10 to 12 ads across about three angles.",
+        "why": "$150 a day gets you to about $450 to $500 spent, which is enough to judge a product, and the angles let you test different ideas.",
+        "funding": "test",
+        "time": "any"
+      },
+      {
+        "text": "With under $500, test one product at $100 a day for 3 days instead of spreading small amounts across several products.",
+        "why": "Zach says the lowest he recommends is $100 a day, and about $450 to $500 spent is enough to judge.",
+        "funding": "small",
+        "time": "any"
+      },
+      {
+        "text": "If you can't fund a test yet, use this time on the product and the ads, and don't test below $100 a day.",
+        "why": "Zach's lowest recommended test budget is $100 a day, and a test needs about $450 to $500 spent before you can judge it.",
+        "funding": "none",
+        "time": "any"
+      }
+    ],
+    "C": [
+      {
+        "text": "Write your scaling rule on a note: above target ROAS for 2 to 3 days in a row, raise the budget 20 percent. Below break-even for 1 or 2 days, cut 20 percent.",
+        "why": "Zach says the bigger the budget, the smaller the jump.",
+        "funding": "any",
+        "time": "low"
+      },
+      {
+        "text": "Check what share of your purchases are click-based, and don't raise your budget until it is 60 percent or more.",
+        "why": "Zach wants 60 percent or more click-based before he raises a budget.",
+        "funding": "any",
+        "time": "low"
+      },
+      {
+        "text": "Stop bumping your budget every day. Pick a 3 day schedule and raise 20 to 30 percent every 3 days.",
+        "why": "At bigger spend the account needs time to learn the new spend, so a daily bump can hurt you.",
+        "funding": "any",
+        "time": "any"
+      },
+      {
+        "text": "Write down your break-even ROAS and don't scale on any day you finish under it.",
+        "why": "Zach says you can't eat below break-even for long while you scale.",
+        "funding": "any",
+        "time": "low"
+      },
+      {
+        "text": "If you cut your budget and still can't get profitable, check your site for anything broken, then plan new ads.",
+        "why": "Budget is not going to fix creative alone, and Zach says broken site pieces or cooked ads are the usual cause.",
+        "funding": "any",
+        "time": "any"
+      },
+      {
+        "text": "Don't practice scaling on a product that is losing money. Use this week to pick and test a product first.",
+        "why": "Zach says to stay profitable while you scale, because you can't eat below break-even for long.",
+        "funding": "none",
+        "time": "any"
+      }
+    ],
+    "D": [
+      {
+        "text": "Pick one product and write its angle in one sentence. Then write three different angles for it.",
+        "why": "Zach's marksman test is one concept with three different angles, one ad each.",
+        "funding": "any",
+        "time": "low"
+      },
+      {
+        "text": "Take your last five ads and write the angle next to each one. If you can't name the reason to buy in one sentence, that ad has no angle.",
+        "why": "Zach says trending formats flop without an angle behind them.",
+        "funding": "any",
+        "time": "low"
+      },
+      {
+        "text": "Write the desire, the experience, the gap and then the angle for your product, in that order.",
+        "why": "That is the order Zach uses to find an angle.",
+        "funding": "any",
+        "time": "any"
+      },
+      {
+        "text": "Find a proven ad for a product like yours and write down its angle, who it talks to and what hook it uses.",
+        "why": "Zach says once a rip wins you learn from it and then make your own, because your own ads can't be ripped.",
+        "funding": "any",
+        "time": "any"
+      },
+      {
+        "text": "Sketch five image ads for five different angles, with one message per image and a big readable headline.",
+        "why": "A video takes about 2 hours to script and edit, and in that time you can test about 5 angles with image ads.",
+        "funding": "any",
+        "time": "high"
+      },
+      {
+        "text": "Take your best ad and write three new hooks for the same angle.",
+        "why": "That is Zach's sniper test: take the angle that got spend and test new hooks, formats and headlines.",
+        "funding": "any",
+        "time": "any"
+      }
+    ],
+    "E": [
+      {
+        "text": "Open your product page on your phone and look only at the first screen. Check whether it shows the offer, the images and some proof.",
+        "why": "About 80 percent of people never scroll below the fold, so the top has to carry the sale.",
+        "funding": "any",
+        "time": "low"
+      },
+      {
+        "text": "Check your average order value. If it is under $20 above your base price, write down two bundles or free gifts the buyer would have bought anyway.",
+        "why": "Zach wants average order value at least $20 above the base price, so a $40 product lands at $60 or more.",
+        "funding": "any",
+        "time": "any"
+      },
+      {
+        "text": "Slide through your product images and ask if you'd know what you get and how it helps if you knew nothing about the product.",
+        "why": "Zach uses 5 to 7 images and that test to make sure the images explain the product.",
+        "funding": "any",
+        "time": "low"
+      },
+      {
+        "text": "Look at three competitor offers and write down what each one gives. If an offer is only 10 to 15 percent off, write a better one.",
+        "why": "In a store Zach reviewed the offer was only 10 to 15 percent off, and he said a better offer could outscale them.",
+        "funding": "any",
+        "time": "any"
+      },
+      {
+        "text": "Add a clear money-back promise to your images and put social proof right under the add to cart button.",
+        "why": "Buyers want risk reversal, and the top of the page has to carry the proof.",
+        "funding": "any",
+        "time": "low"
+      },
+      {
+        "text": "Stop working on your theme, brand story and extra pages until the product proves itself.",
+        "why": "A perfect store for a product that doesn't sell is just a waste of time.",
+        "funding": "any",
+        "time": "low"
+      }
+    ],
+    "F": [
+      {
+        "text": "Write down your daily revenue and which channels it comes from. If it is all Meta, write which channel you would add first once you reach about 3K to 5K a day.",
+        "why": "Zach says the problem shows up around 3K to 5K a day, when copycats launch on Google and Amazon and take your revenue.",
+        "funding": "any",
+        "time": "low"
+      },
+      {
+        "text": "Write down one real change you could make to your product so you can claim a unique mechanism.",
+        "why": "Zach changed the material on his next product so he could avoid a head to head price war.",
+        "funding": "any",
+        "time": "any"
+      },
+      {
+        "text": "Write down who makes your ads and how many new ads they can upload every 3 days. If the answer is you alone, that is your next system or hire.",
+        "why": "Without a way to keep making winning ads, a bigger budget fatigues your account fast.",
+        "funding": "any",
+        "time": "low"
+      },
+      {
+        "text": "Check your chargebacks, refunds, reviews and repeat customers before you scale harder.",
+        "why": "Zach says a good product shows in those numbers, and stability comes before the next scale up.",
+        "funding": "any",
+        "time": "any"
+      },
+      {
+        "text": "Pick one channel or job you would hand to someone else and one you would keep.",
+        "why": "Zach hired out Google ads, TikTok Shop and TikTok ads and kept Amazon himself, because he didn't want to do Google all day.",
+        "funding": "any",
+        "time": "low"
+      },
+      {
+        "text": "If you don't have a winning product yet, write down what you want in place before the first win: another channel, one product change and a way to make new ads.",
+        "why": "Zach's first brand had no other channels, no product work and no moat.",
+        "funding": "none",
+        "time": "any"
+      }
+    ],
+    "S": [
+      {
+        "text": "Write your break-even ROAS, your target and your scaling rule on one page, and don't change them on a bad day.",
+        "why": "A bad day doesn't kill a product, because real customers still buy the next day.",
+        "funding": "any",
+        "time": "low"
+      },
+      {
+        "text": "Keep several test cycles running at once, and don't wait for your best angle to plateau.",
+        "why": "Zach says to keep testing before an angle plateaus.",
+        "funding": "any",
+        "time": "low"
+      },
+      {
+        "text": "Write what each campaign is for in one sentence. If you can't, turn it off.",
+        "why": "Zach says if you can't say what a campaign is for in one sentence, you shouldn't be running it.",
+        "funding": "any",
+        "time": "low"
+      },
+      {
+        "text": "Write down what happens to your revenue if Meta has a bad week.",
+        "why": "Zach says spreading across channels protects you from a bad day or trouble on Meta.",
+        "funding": "any",
+        "time": "any"
+      }
+    ]
+  },
+  "insights": [
+    {
+      "id": "I1",
+      "when": [
+        [
+          4,
+          [
+            0
+          ]
+        ],
+        [
+          5,
+          [
+            0,
+            4
+          ]
+        ]
+      ],
+      "text": "You decide after the first day and you judge your numbers one day at a time. Day one numbers mean nothing because Meta reports with a lag, and same day ROAS isn't finished until the next day. Zach's own winner had a weak day two and a strong day three, so a one day look would have killed it."
+    },
+    {
+      "id": "I2",
+      "when": [
+        [
+          4,
+          [
+            4
+          ]
+        ],
+        [
+          6,
+          [
+            0
+          ]
+        ]
+      ],
+      "text": "You raise the budget as soon as you see a sale or two, and you raise it in big jumps. The account needs time to learn each new spend level. That is why Zach waits for 2 to 3 days above target and then raises 20 percent, not after one good day."
+    },
+    {
+      "id": "I3",
+      "when": [
+        [
+          6,
+          [
+            3
+          ]
+        ],
+        [
+          4,
+          [
+            0,
+            5
+          ]
+        ]
+      ],
+      "text": "You cut the first day the numbers dip and you decide early. A bad day doesn't kill a product. Stores have bad days too, and real customers still buy the next day."
+    },
+    {
+      "id": "I4",
+      "when": [
+        [
+          3,
+          [
+            1
+          ]
+        ],
+        [
+          1,
+          [
+            1
+          ]
+        ]
+      ],
+      "text": "You pick from the top sellers on a research tool and none of your products have worked. High revenue alone is not a reason to pick a product. Zach disagrees with picking a random Cal Data product just because it has high revenue, and he checks for deep desire, a visible result, weight and competitors first."
+    },
+    {
+      "id": "I5",
+      "when": [
+        [
+          3,
+          [
+            2
+          ]
+        ],
+        [
+          2,
+          [
+            0
+          ]
+        ]
+      ],
+      "text": "You copy products that stores have run for a month or more. Sellers who have scaled for 25 to 30 days or more already hold the market share. Meta is an auction, so a competitor with 150 days of history gets the customer before a new brand does."
+    },
+    {
+      "id": "I6",
+      "when": [
+        [
+          7,
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          8,
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "text": "Your ads have no clear angle behind them and you rarely add new ones. A new winning ad is what scales an account, and an ad with no angle can't be tested properly. Zach asks 'of what' about every concept, and if you can't answer, you don't have an angle yet."
+    },
+    {
+      "id": "I7",
+      "when": [
+        [
+          7,
+          [
+            3
+          ]
+        ],
+        [
+          8,
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "text": "You have one ad that worked and you add new ones only when the ads stop working. A single winner can't carry an account for long. Zach uploads new ads every 3 days, and the number depends on spend and hit rate."
+    },
+    {
+      "id": "I8",
+      "when": [
+        [
+          9,
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          5,
+          [
+            3
+          ]
+        ]
+      ],
+      "text": "Your product page sells one product at one price or leans on a discount, and you don't track what a customer spends per order. A strong offer stops the Amazon leak and raises average order value. Zach wants average order value at least $20 above the base price, so a $40 product lands at $60 or more, and that lets you pay more to win a customer."
+    },
+    {
+      "id": "I9",
+      "when": [
+        [
+          9,
+          [
+            3,
+            4
+          ]
+        ],
+        [
+          2,
+          [
+            4
+          ]
+        ]
+      ],
+      "text": "You said getting visitors to buy is the hardest part, and you have few reviews or photos or you aren't sure why people leave. About 80 percent of people never scroll below the fold, so the top of the page has to carry the offer, the images and the proof."
+    },
+    {
+      "id": "I10",
+      "when": [
+        [
+          1,
+          [
+            2
+          ]
+        ],
+        [
+          10,
+          [
+            0,
+            3
+          ]
+        ]
+      ],
+      "text": "A product of yours worked and then died, and your plan for the next winner is to ride it until it dies and start over. That is the pump and dump pattern. Zach's first brand made strong profit for months and then fell three months in a row, because it had no other channels, no product work and no moat."
+    },
+    {
+      "id": "I11",
+      "when": [
+        [
+          1,
+          [
+            3
+          ]
+        ],
+        [
+          6,
+          [
+            0,
+            1,
+            4
+          ]
+        ]
+      ],
+      "text": "Your daily sales are stuck, and you move your budget in big jumps, small daily bumps, or not at all. A fixed rule fixes that. Zach raises 20 percent after 2 to 3 days above target, only when 60 percent or more of purchases are click-based, and at bigger spend he waits 3 days between raises."
+    },
+    {
+      "id": "I12",
+      "when": [
+        [
+          5,
+          [
+            2
+          ]
+        ],
+        [
+          6,
+          [
+            0
+          ]
+        ]
+      ],
+      "text": "You know your break-even ROAS, and you still raise in big jumps. Knowing the number is only half of it. The bigger the budget, the smaller the jump."
+    },
+    {
+      "id": "I13",
+      "when": [
+        [
+          13,
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          4,
+          [
+            0,
+            3,
+            5
+          ]
+        ]
+      ],
+      "text": "You can't put much into ads right now and you aren't sure how to test. Zach's lowest test budget is $100 a day, and about $450 to $500 spent is enough to judge a product. That is the number to save toward before you test."
+    },
+    {
+      "id": "I14",
+      "when": [
+        [
+          10,
+          [
+            4
+          ]
+        ],
+        [
+          14,
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "text": "You do everything yourself and you don't have many hours. Every ad costs time or money. Zach names creative strategists and editors as the people who make them, and at higher spend he uploads 30 to 50 ads every 3 days, which is team level output."
+    },
+    {
+      "id": "I15",
+      "when": [
+        [
+          7,
+          [
+            2
+          ]
+        ],
+        [
+          9,
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "text": "Your ads have a clear angle, and your product page sells one product at one price or leans on a discount. The ad gets the click and the offer decides the purchase. Without a strong offer, buyers go to Amazon, where they expect it cheaper and faster."
+    }
+  ],
+  "lessons": {
+    "A": [
+      "A winning product starts with a deep desire, something the buyer can't stop thinking about. Zach's test is I need this versus I want this. A severe migraine is a need. A minor headache is a want, and that buyer goes to Amazon.",
+      "Pick something visual or instant, where the buyer sees it work with no talking. When they see it work, skepticism drops. Zach says if the customer believes the product works, they will buy.",
+      "Aim for market sophistication level 3 to 4. That means the buyer has seen products promising the same outcome, so yours needs a mechanism with a logical reason the claim is achievable. Zach tells new sellers to avoid level 5 markets like hair loss, weight loss supplements and shapewear.",
+      "Keep it light and cheap. Under 3 kg is the absolute maximum and 1 to 2 kg or less is best. Shipping from China is charged on size plus weight, and Zach says about 1 kg costs $6 to $7 and about 3 kg costs $20 to $24. Then mark it up 4x to 5x on cost, because a bigger markup gives a lower break-even ROAS.",
+      "Check the competition in Facebook Ads Library. Zach aims for one to three real competitors and none running much longer than 20 days. A competitor with a long history and a large spend gets the customer before you do, because Meta is an auction."
+    ],
+    "B": [
+      "Day one numbers mean absolutely nothing. Give every product at least 3 days and judge on 3 or 7 day click data, because Meta reports with a lag and same day ROAS isn't finished until the next day.",
+      "Test in one broad campaign in the US at $150 a day, and never below $100 a day. After about $450 to $500 spent you have enough to judge. Launch 10 to 12 ads across about three angles, and never set a minimum spend on any ad.",
+      "Know your break-even ROAS first. Zach wants 1.2 to 1.4, and he wants about a full point above break-even to scale. KPI just means the target you set.",
+      "If Meta won't spend on an ad, it's just not a good ad, and minimum spend won't fix that. Turn an ad off only when the test finished and Meta stopped spending and it missed target, or when it is eating spend below break-even for about 2 days.",
+      "A bad day doesn't kill a product. Real customers still buy the next day. If you land in the in-between, either the website is holding you back, through the offer, price or product page, or the ads are, and you need better creatives."
+    ],
+    "C": [
+      "The bigger the budget, the smaller the jump. From 1K a day, going to 2K is reasonable when you're well above target. From 60K a day, even 50 percent is a lot.",
+      "Daily rule: when you are above target ROAS for 2 to 3 days in a row, raise the budget 20 percent, and only if 60 percent or more of purchases are click-based. When you are below break-even for 1 or 2 days, cut 20 percent, unless you're already at your minimum spend.",
+      "Don't bump daily at larger spend. Raise 20 to 30 percent every 3 days so the account has time to learn the new spend.",
+      "Budget is not going to fix creative alone. A new winning ad is what scales an account, and if you descale and still can't be profitable, something on the site is broken or the ads are cooked.",
+      "Under about 3K a day, one broad campaign is all you need. Stay profitable while you scale, because you can't eat below break-even for long, and expect margins to fall as copycats arrive."
+    ],
+    "D": [
+      "The angle is the reason to buy. The concept is what you test, like us versus them or before and after. The format is how it's delivered, like UGC or a static image. Ask 'of what' about every concept, and if you can't answer, you don't have an angle.",
+      "Trending formats flop without an angle. The format grabs attention and the angle makes people buy.",
+      "To find an angle, start with the desire, then the experience, then the gap, then the angle. The desire is what they want, the experience is what they do now, and the gap is why that isn't working.",
+      "Marksman test: one concept, three different angles, one ad each. One ad per angle is not enough to kill an angle for good, so it only shows where to dig. Then run the sniper test on the angle that got spend, with new hooks, formats and headlines.",
+      "Image ads test angles faster than video. A video takes about 2 hours to script and edit, and in that time you can test about 5 angles with images. Keep one message per image, a big readable headline and a clear product."
+    ],
+    "E": [
+      "Put about 90 percent of your effort above the fold: the offer, the product images and social proof. You don't need an advertorial or a prelander when you're starting.",
+      "A strong offer does two jobs. It stops the Amazon leak and it raises average order value. Without one, buyers go to Amazon, where they expect it cheaper and faster.",
+      "Aim for average order value at least $20 above the base price. Free gifts work best when they're things the buyer would have bought anyway, and bundles should be labeled clearly.",
+      "Use 5 to 7 product images: a hero shot, the product in use, a benefit callout, what's in the box and sizing, features, and a review image. The test is whether someone who knows nothing about the product understands what they get and how it helps from sliding through the images.",
+      "Social proof goes everywhere: the images, right under add to cart, the cart and checkout. About 80 percent of people never scroll below the fold. A perfect store for a product that doesn't sell is just a waste of time, so build it in a day and fix it after the product proves itself."
+    ],
+    "F": [
+      "Traditional dropshipping is a pump and dump. A product scales, competitors arrive, margins fall, the brand dies and you start over. Zach says the problem shows up around 3K to 5K a day, when copycats launch the same product on Google and Amazon and take your revenue.",
+      "Zach's switch is fast expansion. Once you reach about 3K to 5K a day, add Amazon, Google including YouTube, TikTok Shop and TikTok ads. Spreading across channels protects you from a bad day on Meta.",
+      "Build a moat. Change something real about the product so you can claim a unique mechanism and avoid a head to head price war. Zach's first brand had no other channels, no product change and no moat, so when the market flooded he could do nothing.",
+      "Build a creative system before you scale. You need a way to keep making winning ads, or a bigger budget fatigues your account fast. At higher spend Zach uploads 30 to 50 ads every 3 days, which is team level output.",
+      "Stability comes before the next scale up. A good product shows in low chargebacks, low refunds, good reviews and more repeat customers. Zach hired out Google ads, TikTok Shop and TikTok ads, and kept Amazon himself."
+    ],
+    "S": [
+      "Structure won't save bad ads. A new winning ad is still what scales the account, and structure only squeezes more spend out of ads that already work.",
+      "If you can't say what a campaign is for in one sentence, you shouldn't be running it. Zach disagrees with stacking campaigns that have no reason to exist.",
+      "Keep several test cycles running at once, and don't wait for an angle to plateau before you test more.",
+      "Stability comes before the next scale up. Zach's first brand made strong profit for months and then fell for three months in a row, because it had no other channels, no product work and no moat."
+    ]
+  },
+  "angles": [
+    {
+      "id": "written",
+      "instruction": "Open with the lead's own written words, quoted briefly, then connect them to their answers. Use only if a written answer exists."
+    },
+    {
+      "id": "strength",
+      "instruction": "Open with one of their strengths, then turn to what is holding them back."
+    },
+    {
+      "id": "cost",
+      "instruction": "Open with the answer that costs them the most, stated plainly."
+    },
+    {
+      "id": "goal",
+      "instruction": "Open with the thing they said is hardest for them right now."
+    },
+    {
+      "id": "moment",
+      "instruction": "Open with what happens in the moment after their most costly habit, in one or two plain sentences."
+    }
+  ],
+  "examples": [
+    {
+      "name": "test day two",
+      "text": "Zach's own test went like this. Day 2: $147 spent, 3 purchases, 1.12 ROAS. Day 3: $119 spent, 4 purchases, 3.4 ROAS. Day 4: 2.31 ROAS on $693 spent. He says killing it on a bad first day would have cost him the winner.",
+      "letters": [
+        "B"
+      ]
+    },
+    {
+      "name": "full point above",
+      "text": "With a break-even ROAS of 1.2, Zach wants at least 2.2 to scale. With a break-even of 1.6 he would need 2.6 every single day, which is very hard.",
+      "letters": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "name": "bad day",
+      "text": "A bad day does not kill a product. Stores have bad days too, and real customers still buy the next day.",
+      "letters": [
+        "B",
+        "S"
+      ]
+    },
+    {
+      "name": "migraine",
+      "text": "A severe migraine versus a minor headache. The migraine buyer needs it. The headache buyer only wants it, so they think it would be nice and go to Amazon.",
+      "letters": [
+        "A"
+      ]
+    },
+    {
+      "name": "mattress topper",
+      "text": "Zach passed on a cooling mattress topper because its ads talked about comfort and not the desire behind it, which is sleeping through the night.",
+      "letters": [
+        "A",
+        "D"
+      ]
+    },
+    {
+      "name": "shipping",
+      "text": "About 1 kg costs $6 to $7 to ship from China and about 3 kg costs $20 to $24. A big light product still costs a lot, because shipping is charged on size plus weight.",
+      "letters": [
+        "A"
+      ]
+    },
+    {
+      "name": "gift card angle",
+      "text": "A buyer wants a gift that gets used and buys a gift card every year. Gift cards feel lazy, so the angle is better than another gift card.",
+      "letters": [
+        "D"
+      ]
+    },
+    {
+      "name": "pixar ad",
+      "text": "Nobody is going to buy your product just because you made a Pixar ad or an animation ad. The format grabs attention and the angle makes people buy.",
+      "letters": [
+        "D"
+      ]
+    },
+    {
+      "name": "five angles",
+      "text": "A video takes about 2 hours to script and edit. In that time you can test about 5 angles with image ads, then build the video on the angle that wins.",
+      "letters": [
+        "D",
+        "S"
+      ]
+    },
+    {
+      "name": "above the fold",
+      "text": "Zach sent about 90 percent of his traffic straight to the product page and put about 90 percent of his effort above the fold: the offer, the product images and social proof.",
+      "letters": [
+        "E"
+      ]
+    },
+    {
+      "name": "forty to sixty",
+      "text": "A $40 product should have a $60 average order value or more. Zach's free gift examples are things the buyer would have bought anyway, like a battle rope with a free video tutorial and gloves.",
+      "letters": [
+        "E"
+      ]
+    },
+    {
+      "name": "one K to two K",
+      "text": "From 1K a day, going to 2K is reasonable when you're well above target. From 60K a day, doubling to 120K is suicidal and even 50 percent is a lot.",
+      "letters": [
+        "C"
+      ]
+    },
+    {
+      "name": "margins fall",
+      "text": "Margins of 25 to 30 percent can drop to 10 to 15 percent around 3K to 5K a day, as copycats arrive.",
+      "letters": [
+        "C",
+        "F"
+      ]
+    },
+    {
+      "name": "first brand",
+      "text": "Zach's first brand made strong profit for months and then fell for three months in a row. It had no other channels, no product work and no moat, so when the market flooded he could do nothing.",
+      "letters": [
+        "F",
+        "S"
+      ]
+    },
+    {
+      "name": "one point two on Meta",
+      "text": "A 1.2 ROAS on Meta can still be 2.4 to 2.5 overall once the other channels add revenue, which is why Zach spreads across channels.",
+      "letters": [
+        "F",
+        "S"
+      ]
+    }
+  ],
+  "lead_rules": {
+    "Hot": "Readiness (question 15) is 'Ready to start now' or 'Within the next 30 days', AND (budget (question 13) is '$500 to $2,000' or more, OR experience (question 12) is '1 to 2 years' or 'More than 2 years').",
+    "Warm": "Readiness is 'Ready to start now' or 'Within the next 30 days' (and not Hot), OR readiness is 'Not sure' and experience is '3 to 12 months' or longer.",
+    "Nurture": "Everyone else."
+  },
+  "bridge_line": "Everything I just gave you is the start. If you want the rest, apply below and we'll see if it's a fit.",
+  "disclaimer": "Results are not typical. This is education, not business or financial advice.",
+  "headings": [
+    "What I see in your answers",
+    "Where I'd start",
+    "Three things to do now",
+    "What BrandBuilt adds"
+  ],
+  "voice_quotes": [
+    "if you can't say what the campaign's actually for in one sentence, then you should not be running it.",
+    "Day one numbers mean absolutely nothing to us.",
+    "if Meta won't spend on an ad, it's just not good enough. It's just not a good ad.",
+    "A perfect store for a product that doesn't sell is just a waste of time.",
+    "structure won't save bad ads. A new winning ad is still what scales the account.",
+    "If you try to target everybody in your ad, you're really targeting nobody.",
+    "The angle is the reason to buy, right?",
+    "Nobody's going to buy your product just because you made a Pixar ad or an animation ad.",
+    "Budget is not going to fix creative alone.",
+    "the bigger the budget, the smaller the jump.",
+    "You're not behind. You're not missing some secret.",
+    "Don't quote me 100% on this, but I'm pretty sure I read a stat"
+  ],
+  "voice_rules": [
+    "Write the way Zach talks on camera: direct and casual, like a guy showing you his ad account. Cursing stays rare: at most one mild curse word in the whole piece, and only when it fits. Most pieces have none.",
+    "Use contractions: you're, I'm, that's, don't, it's.",
+    "Medium sentences joined with and, so, because, and but. A short rule now and then, like 'the bigger the budget, the smaller the jump.' Not a string of short ones.",
+    "Talk straight to one person. Use you. No 'guys' and no 'folks'.",
+    "Say what Zach does and why, from his own account and his own stores, in first person.",
+    "Admit what he doesn't know. He says things like 'don't quote me 100% on this' and 'I don't really know this brand too much in depth'.",
+    "Use real settings and small numbers: $150 a day, 3 days, 20 percent, 1.2 break-even. Say percent, not the symbol.",
+    "Spoken openers are fine in small doses: look, so, now, listen. A tag like 'right?' is fine once. Use at most two openers in the whole piece.",
+    "Be blunt and kind. Never insult the reader. Tell them what is wrong and what to do about it.",
+    "No hype words, no coach-speak, no motivational closing. No 'you've got this'."
+  ],
+  "samples": [
+    "What I see in your answers\nMarcus, you wrote that you keep killing products \"right before they might work\", and your answers show me why. You decide after the first day, you judge your numbers by total sales, and you cut or turn off ads the first time the numbers dip. It shows up in almost everything you told me. A bad day doesn't kill a product. Stores have bad days too, and real customers still buy the next day. When you only look at total sales you can't tell a failing product from a slow day, so winners get cut right next to the losers. The second thing shows up in several answers. You've launched products and none have worked yet, and you pick from the top sellers on a research tool. I disagree with grabbing a random Cal Data product because it has high revenue, and I check for deep desire, a visible result, weight and competitors first. The good part is that you add new ads every few days with new ideas to test, and a new winning ad is what scales an account.\n\nWhere I'd start\nI'd start with how you read a test, before you launch anything new. The first number is your break-even ROAS, the point where your ads make you no profit. I want mine around 1.2 to 1.4, and to scale I want about a full point above it. With a break-even of 1.2, I'm looking for at least 2.2. With a break-even of 1.6, I'd need 2.6 every single day, which is very hard. On a dip, you turn something off on a number that isn't finished yet, and every product you cut early is ad money spent with nothing learned. I turn an ad off for two reasons only. Either the test finished, Meta stopped spending and it missed target, or it's eating spend below break-even for about 2 days. Starting here fits you because you've got room to run real tests, and what's missing is reading them.\n\nThree things to do now\n1. Plan your next test at $150 a day for at least 3 days, with 10 to 12 ads across about three angles, and write the three angles down today. A $150 day gets you to about $450 to $500 spent, which is enough to judge a product.\n2. Write one rule on a note and put it next to your screen: no product gets judged before day 3, and no ad gets judged on one day. Day one numbers mean absolutely nothing, and Meta reports with a lag, so same day ROAS isn't finished until the next day.\n3. Open your last test and look at the 3 or 7 day click data instead of one day. If you cut it on a day one or day two number, write down what it did on day 3. My own winner had a bad day two and a strong day three, and I'd have lost it if I'd killed it early.\n\nWhat BrandBuilt adds\nI left some things out on purpose. I didn't show you how I build my test campaign setting by setting, or the 7 day labels I give each ad and where each one goes after the test. Knowing this on paper and running it with real ad spend are two different things. Inside BrandBuilt I look over students' stores before they launch and I review the ads they send me.\nEverything I just gave you is the start. If you want the rest, apply below and we'll see if it's a fit.",
+    "What I see in your answers\nPriya, you've done a lot right. You check a buyer's desire, the weight and the competition before you pick a product, you give every test at least 3 days, and your ads are built around one clear angle for one type of buyer. What's holding you back comes after a product sells. Your daily sales are stuck, and you raise your budget in one big jump when a day goes well. I raise 20 percent after 2 to 3 days above target, only when 60 percent or more of purchases are click-based, and at bigger spend I wait 3 days between raises. It shows up in almost everything you told me. The second thing sits in your offer. You sell one product at one price and you don't track what the average customer spends per order, which is called average order value. Your ads get the click and the offer decides the purchase, and without a strong offer buyers go to Amazon, where they expect it cheaper and faster.\n\nWhere I'd start\nI'd start with the size of your jumps. The bigger the budget, the smaller the jump. From 1K a day, going to 2K is reasonable when you're well above target. From 60K a day, even 50 percent is a lot. Under about 3K a day, one broad campaign is all you need, so you don't need a fancier structure. Budget is not going to fix creative alone, and a new winning ad is what scales an account, so keep feeding it new ads while you raise in steps. After that, look at the top of your product page. I sent about 90 percent of my traffic straight to the product page and put about 90 percent of my effort above the fold, which is everything you see before you scroll: the offer, the product images and social proof. About 80 percent of people never scroll below it, so that's where the sale gets decided.\n\nThree things to do now\n1. Write your scaling rule on a note today: above target ROAS for 2 to 3 days in a row, raise the budget 20 percent. Below break-even for 1 or 2 days, cut 20 percent. Put your target ROAS at the top of it. With a rule written down, you don't decide on a good day when you feel brave.\n2. Stop bumping your budget every day. Pick a 3 day schedule, mark it on your calendar, and raise 20 to 30 percent every 3 days. At bigger spend the account needs time to learn the new spend, so a daily bump can hurt you more than it helps.\n3. Write down your break-even ROAS and don't scale on any day you finish under it. Check it at the end of each day before you touch the budget. You can't eat below break-even for long while you scale, and this one line protects the whole account.\n\nWhat BrandBuilt adds\nI left some things out on purpose. I didn't show you how I build my scaling campaign and its budgets, or how the zombie campaign and the fast scaling tactics work. Knowing this on paper and running it with real ad spend are two different things, and the right move depends on your actual numbers. Inside BrandBuilt I look over students' stores before they launch and I review the ads they send me.\nEverything I just gave you is the start. If you want the rest, apply below and we'll see if it's a fit."
+  ],
+  "ai_tell_words": [
+    "delve",
+    "leverage",
+    "robust",
+    "streamline",
+    "harness",
+    "utilize",
+    "certainly",
+    "landscape",
+    "tapestry",
+    "game-changer",
+    "game changer",
+    "framework",
+    "paradigm",
+    "synergy",
+    "ecosystem",
+    "journey",
+    "unlock",
+    "navigate",
+    "dive into",
+    "deep dive",
+    "worth noting",
+    "importantly",
+    "interestingly",
+    "notably",
+    "here's the",
+    "here's what",
+    "think of it as",
+    "imagine",
+    "let's break",
+    "let's unpack",
+    "in today's",
+    "whether you're",
+    "at the end of the day",
+    "ultimately",
+    "crucial",
+    "essential",
+    "vital",
+    "key takeaway",
+    "elevate",
+    "empower",
+    "seamless",
+    "transformative",
+    "moreover",
+    "furthermore",
+    "in conclusion",
+    "serves as",
+    "stands as",
+    "quietly",
+    "deeply",
+    "fundamentally",
+    "remarkably",
+    "arguably",
+    "genuinely",
+    "honestly",
+    "straightforward",
+    "guarantee",
+    "guaranteed"
+  ],
+  "ai_tell_patterns": [
+    "(it'?s|it is|this is|that'?s|that is) not [^.?!]{1,60}[,;] ?(it'?s|it is|but|this is|that'?s)",
+    "\\bnot just [^.?!]{1,60} but\\b",
+    "\\b(isn'?t|aren'?t|wasn'?t|weren'?t|doesn'?t|don'?t) [^.?!]{1,50}\\. (it'?s|they'?re|that'?s|it is)",
+    "[^.?!]*\\?\\s+(a|an|the)\\s+[^.?!]{1,40}\\.",
+    ",\\s+(highlighting|showcasing|underscoring|reflecting|ensuring|allowing|enabling|empowering|creating|making)\\b",
+    "[!;]",
+    "[*#\\u2192\\u2014\\u2013]",
+    "[\\u{1F300}-\\u{1FAFF}]"
+  ],
+  "delivery_email": {
+    "from": "Zach from BrandBuilt",
+    "subject": "Your 2027 Scaling Guide is ready",
+    "preview": "Built from every answer you gave.",
+    "body": "hey {{ subscriber.first_name }},\n\nYour 2027 Scaling Guide is ready. It's built from the answers you gave, so it's about your store and nobody else's.\n\nIt covers what's holding you back, where to start, and three things to do right away. Then it shows what BrandBuilt adds.\n\nRead it now and do the first action today.\n\nOpen your guide: [PDF LINK]\n\nZach\n\nP.S. Watch this next: [YOUTUBE LINK]"
+  }
+}

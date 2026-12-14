@@ -1,0 +1,9 @@
+node_modules
+.next
+.data
+.env.local
+next-env.d.ts
+*.tsbuildinfo
+
+# Transcripts and notes from the paid course and mentorship calls stay on this computer
+knowledge/
