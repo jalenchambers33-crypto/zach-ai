@@ -24,6 +24,8 @@ export const env = {
 
   get emailProviderKey() { return v("EMAIL_PROVIDER_KEY"); }, // Kit v4 API key. Empty = local outbox file.
   get kitApiBase() { return v("KIT_API_BASE", "https://api.kit.com"); },
+  /** Kit sequence that holds the guide email. When set, each lead is added to it directly, so the email goes out at once. */
+  get kitSequenceId() { return v("KIT_SEQUENCE_ID").replace(/\D/g, ""); },
   get kitTriggerTag() { return v("KIT_TRIGGER_TAG", "2027 Scaling Guide"); },
 
   get databaseUrl() { return v("DATABASE_URL") || v("POSTGRES_URL"); }, // POSTGRES_URL: the name some hosts' database add-ons use

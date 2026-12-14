@@ -74,7 +74,11 @@ export async function sendDeliveryEmail(lead: Lead, pdfLink: string): Promise<st
     await kit("subscribers", { email_address: lead.email, first_name: lead.firstName, fields });
     await kitTag(`Diagnosis: ${lead.primaryLabel}`, lead.email);
     await kitTag(`Lead type: ${lead.leadType}`, lead.email);
-    await kitTag(env.kitTriggerTag, lead.email); // last, because this starts the email
+    await kitTag(env.kitTriggerTag, lead.email); // last, because a Kit automation can start the email from it
+    if (env.kitSequenceId) { // the direct way: Kit sends the sequence's first email straight away
+      await kit(`sequences/${env.kitSequenceId}/subscribers`, { email_address: lead.email });
+      return "sent to Kit (added to the email sequence)";
+    }
     return "sent to Kit";
   } catch (e) { return `failed: ${(e as Error).message}`; }
 }
