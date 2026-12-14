@@ -26,7 +26,7 @@ export const env = {
   get kitApiBase() { return v("KIT_API_BASE", "https://api.kit.com"); },
   get kitTriggerTag() { return v("KIT_TRIGGER_TAG", "2027 Scaling Guide"); },
 
-  get databaseUrl() { return v("DATABASE_URL"); },
+  get databaseUrl() { return v("DATABASE_URL") || v("POSTGRES_URL"); }, // POSTGRES_URL: the name some hosts' database add-ons use
   get dataDir() { return v("DATA_DIR", ".data"); },
   get publicBaseUrl() { return v("PUBLIC_BASE_URL", "http://localhost:3100").replace(/\/+$/, ""); },
   get adminPassword() { return v("ADMIN_PASSWORD"); },

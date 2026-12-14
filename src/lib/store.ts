@@ -112,12 +112,26 @@ export class PgStore implements Store {
   }
 }
 
+/** Same as db/schema.sql, so a new database needs no setup by hand. */
+const SCHEMA = `
+create table if not exists leads (
+  id text primary key, created_at timestamptz not null default now(), email text not null, lead_type text not null,
+  primary_label text not null, is_test boolean not null default false, data jsonb not null);
+create index if not exists leads_created_at_idx on leads (created_at desc);
+create index if not exists leads_email_idx on leads (email);
+create table if not exists guide_pdfs (lead_id text primary key references leads (id) on delete cascade, pdf bytea not null);
+alter table leads enable row level security;
+alter table guide_pdfs enable row level security;`;
+
 let store: Promise<Store> | null = null;
 export function getStore(): Promise<Store> {
   store ??= (async () => {
     if (!env.databaseUrl) return new FileStore();
     const { Pool } = await import("pg");
-    return new PgStore(new Pool({ connectionString: env.databaseUrl, max: 5 }));
+    const pool = new Pool({ connectionString: env.databaseUrl, max: 5 });
+    await pool.query(SCHEMA); // creates the tables on first use; safe to run again
+    return new PgStore(pool);
   })();
+  store.catch(() => { store = null; });
   return store;
 }
