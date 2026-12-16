@@ -1,5 +1,6 @@
 import { after } from "next/server";
 import { env } from "@/config/env";
+import { statusToken } from "@/lib/delivery";
 import { createLead, runLead } from "@/lib/pipeline";
 import { clientIp, rateLimit } from "@/lib/ratelimit";
 import { validateSubmission } from "@/lib/validate";
@@ -14,5 +15,5 @@ export async function POST(req: Request) {
   if (!v.ok) return Response.json({ errors: v.errors }, { status: 422 });
   const lead = await createLead(v.value);
   after(() => runLead(lead.id)); // the guide is written after this response; the result page polls for it
-  return Response.json({ id: lead.id, token: lead.viewToken }); // nothing about scoring or lead type
+  return Response.json({ id: lead.id, token: lead.viewToken, statusToken: statusToken(lead.id) }); // nothing about scoring or lead type
 }

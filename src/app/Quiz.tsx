@@ -62,8 +62,11 @@ export default function Quiz({ questions, consent, embed = false, confirmationUr
       const data = await res.json();
       if (res.ok) {
         if (confirmationUrl) { // the guide still gets written; it reaches them through the CRM's email
-          if (embed) tellLander({ type: "confirm", url: confirmationUrl });
-          window.top === window ? window.location.assign(confirmationUrl) : setTimeout(() => window.location.assign(confirmationUrl), 1500);
+          // After the #, so it stays in the browser. The page uses it to ask when the email has really gone out.
+          const url = `${confirmationUrl}#id=${encodeURIComponent(data.id)}&s=${encodeURIComponent(data.statusToken)}`;
+          if (embed) tellLander({ type: "confirm", url });
+          if (window.top === window) window.location.assign(url);
+          else setTimeout(() => window.location.assign(url), 1500);
           return;
         }
         const path = `/result/${data.id}?t=${encodeURIComponent(data.token)}`;

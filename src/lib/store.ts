@@ -33,6 +33,12 @@ export interface Lead {
   flagReason: string | null;
   pdfLocation: string | null;
   emailStatus: string | null;
+  // For the confirmation page. Optional, because leads saved before this existed don't have them.
+  emailStartedAt?: string | null; // when we asked Kit to send the guide email
+  emailSentAt?: string | null; // when Kit says it sent it
+  emailRepeat?: boolean; // this address already had the guide email, so Kit won't send it again
+  emailCheckedAt?: string | null; // when we last asked Kit
+  kitSubscriberId?: number | null;
   webhookStatus: string | null;
   error: string | null;
 }

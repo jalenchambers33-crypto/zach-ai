@@ -23,6 +23,9 @@ export function verifyPdfSig(leadId: string, exp: string | null, sig: string | n
   return sameString(sign(`pdf:${leadId}:${exp}`), sig);
 }
 
+// ---------- The confirmation page's key: it can only ask how far along the email is, never open the guide ----------
+export const statusToken = (leadId: string) => sign(`status:${leadId}`);
+
 // ---------- Delivery email: a fixed template, never written by the AI ----------
 export function renderDeliveryEmail(pdfLink: string) {
   const t = DATA.delivery_email;
@@ -32,11 +35,12 @@ export function renderDeliveryEmail(pdfLink: string) {
 // ---------- Kit, API v4 ----------
 // Kit's API can't send a one-off email, so a Kit automation does: it starts when the trigger tag is added and sends the
 // template above with {{ subscriber.pdf_link }} where [PDF LINK] goes. Here we save the link and tags on the subscriber first.
-async function kit(route: string, body: unknown): Promise<Record<string, { id?: number; key?: string }>> {
+type KitReply = Record<string, { id?: number; key?: string; added_at?: string; stats?: { last_sent?: string | null } }>;
+export async function kit(route: string, body?: unknown): Promise<KitReply> {
   const res = await fetch(`${env.kitApiBase}/v4/${route}`, {
-    method: "POST",
+    method: body === undefined ? "GET" : "POST",
     headers: { "X-Kit-Api-Key": env.emailProviderKey, "Content-Type": "application/json", Accept: "application/json" },
-    body: JSON.stringify(body),
+    body: body === undefined ? undefined : JSON.stringify(body),
     signal: AbortSignal.timeout(15_000),
   });
   const json = await res.json().catch(() => ({}));
@@ -60,7 +64,8 @@ async function kitTag(name: string, email: string) {
 }
 export const resetKitCache = () => known.clear(); // for tests
 
-export async function sendDeliveryEmail(lead: Lead, pdfLink: string): Promise<string> {
+/** `record` saves what the confirmation page needs to follow the email. */
+export async function sendDeliveryEmail(lead: Lead, pdfLink: string, record: (p: Partial<Lead>) => Promise<void> = async () => {}): Promise<string> {
   if (!env.emailProviderKey && env.databaseUrl) return "not sent: no EMAIL_PROVIDER_KEY (the CRM sends it)"; // hosted: no disk to write to
   if (!env.emailProviderKey) { // no key yet: write the rendered email to a local outbox
     const dir = path.join(/*turbopackIgnore: true*/ process.cwd(), env.dataDir);
@@ -71,12 +76,15 @@ export async function sendDeliveryEmail(lead: Lead, pdfLink: string): Promise<st
   try {
     const fields: Record<string, string> = {};
     for (const [label, value] of Object.entries({ pdf_link: pdfLink, primary_diagnosis: lead.primaryLabel, lead_type: lead.leadType })) fields[await kitField(label)] = value;
-    await kit("subscribers", { email_address: lead.email, first_name: lead.firstName, fields });
+    const { subscriber } = await kit("subscribers", { email_address: lead.email, first_name: lead.firstName, fields });
     await kitTag(`Diagnosis: ${lead.primaryLabel}`, lead.email);
     await kitTag(`Lead type: ${lead.leadType}`, lead.email);
+    await record({ kitSubscriberId: subscriber?.id ?? null, emailStartedAt: new Date().toISOString() });
     await kitTag(env.kitTriggerTag, lead.email); // last, because a Kit automation can start the email from it
     if (env.kitSequenceId) { // the direct way: Kit sends the sequence's first email straight away
-      await kit(`sequences/${env.kitSequenceId}/subscribers`, { email_address: lead.email });
+      const added = (await kit(`sequences/${env.kitSequenceId}/subscribers`, { email_address: lead.email })).subscriber?.added_at;
+      // Added before this quiz: they've had the email already, and Kit sends it to each address once.
+      if (added && Date.parse(added) < Date.parse(lead.createdAt) - 60_000) await record({ emailRepeat: true });
       return "sent to Kit (added to the email sequence)";
     }
     return "sent to Kit";

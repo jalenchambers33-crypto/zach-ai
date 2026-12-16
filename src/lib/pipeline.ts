@@ -55,7 +55,7 @@ export async function runLead(id: string, model?: ModelFn): Promise<Lead> {
       // The webhook goes out for held guides too, so the lead still reaches follow-up. A guide written again from the
       // admin page sends it again, so the CRM gets the links once the guide is ready.
       const [emailStatus, webhookStatus] = await Promise.all([
-        gen.compliant ? sendDeliveryEmail(lead, signedPdfUrl(id)) : Promise.resolve("not sent: guide is held"),
+        gen.compliant ? sendDeliveryEmail(lead, signedPdfUrl(id), save) : Promise.resolve("not sent: guide is held"),
         postWebhook(lead),
       ]);
       await save({ emailStatus, webhookStatus });
