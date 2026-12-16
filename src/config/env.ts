@@ -19,8 +19,9 @@ export const env = {
   get youtubeLink() { return v("YOUTUBE_LINK", "[YOUTUBE LINK TO BE SUPPLIED]"); },
   get webhookUrl() { return v("WEBHOOK_URL"); },
   get smsConsentText() { return v("SMS_CONSENT_TEXT", consentDefault); },
-  get privacyPolicyLink() { return v("PRIVACY_POLICY_LINK"); },
-  get termsLink() { return v("TERMS_LINK"); },
+  /** Our own /privacy and /terms pages, unless another link is set. */
+  get privacyPolicyLink() { return v("PRIVACY_POLICY_LINK", `${this.publicBaseUrl}/privacy`); },
+  get termsLink() { return v("TERMS_LINK", `${this.publicBaseUrl}/terms`); },
 
   get emailProviderKey() { return v("EMAIL_PROVIDER_KEY"); }, // Kit v4 API key. Empty = local outbox file.
   get kitApiBase() { return v("KIT_API_BASE", "https://api.kit.com"); },

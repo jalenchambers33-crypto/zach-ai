@@ -19,7 +19,7 @@ Open http://localhost:3100. Admin is at /admin.
 ## Before it goes live
 
 1. Fill in `.env.local`. `.env.example` explains each value.
-2. Replace the two placeholders in the SMS consent by setting `PRIVACY_POLICY_LINK` and `TERMS_LINK`. Until then leads see the bracketed text.
+2. The SMS consent links to the app's own `/privacy` and `/terms` pages (`src/app/(site)/privacy`, `src/app/(site)/terms`, details in `src/config/legal.ts`). To use other pages, set `PRIVACY_POLICY_LINK` and `TERMS_LINK`.
 3. Create a Postgres database (Supabase is fine), run `db/schema.sql`, and set `DATABASE_URL`.
 4. Set up the Kit email, below.
 5. Run `npm run test:live`, then the human read test in the brief.
