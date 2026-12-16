@@ -18,7 +18,7 @@ describe("Zach's added teaching", () => {
   });
 
   it("refuses to change a lesson or action that doesn't exist", () => {
-    const empty = { action_needs: {}, lessons: {}, replace_lessons: {}, actions: {}, replace_actions: {}, examples: [], voice_quotes: [] };
+    const empty = { action_needs: {}, lessons: {}, replace_lessons: {}, actions: {}, replace_actions: {}, examples: [], voice_quotes: [], headings: [], samples: [] };
     expect(() => mergeKnowledge(BRIEF_DATA, { ...empty, action_needs: { A: { "99": "ads" } } })).toThrow(/A99/);
     expect(() => mergeKnowledge(BRIEF_DATA, { ...empty, replace_lessons: { B: { "40": "x" } } })).toThrow(/B40/);
   });

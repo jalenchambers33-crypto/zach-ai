@@ -3,6 +3,7 @@ import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import type { PublicQuestion } from "@/config";
 import Waiting from "./Waiting";
+import { cleanPhone } from "@/lib/phone";
 
 const TOTAL = 18;
 const part = (n: number) => (n <= 11 ? "Part 1: Finding, testing and scaling" : n <= 15 ? "Part 2: Where you are" : "Part 3: Where to send your guide");
@@ -136,7 +137,7 @@ export default function Quiz({ questions, consent, embed = false, confirmationUr
           {step === 17 && field("email", "What is your email?", "Your guide goes here as a PDF.", { type: "email", autoComplete: "email", inputMode: "email", maxLength: 254 })}
           {step === 18 && (
             <>
-              {field("mobile", "What is your mobile number?", "Optional. Leave it blank if you want.", { type: "tel", autoComplete: "tel", inputMode: "tel", maxLength: 24 })}
+              {field("mobile", "What is your mobile number?", "Outside the US or Canada? Start with + and your country code.", { type: "tel", autoComplete: "tel", inputMode: "tel", maxLength: 24 })}
               <label className="consent">
                 <input type="checkbox" checked={form.smsConsent} onChange={(e) => setForm({ ...form, smsConsent: e.target.checked })} />
                 <span>{consent}</span>
@@ -144,7 +145,7 @@ export default function Quiz({ questions, consent, embed = false, confirmationUr
               {errors.form && <p className="err" role="alert">{errors.form}</p>}
             </>
           )}
-          <button className="btn" type="submit" disabled={(step === 16 && !form.firstName.trim()) || (step === 17 && !emailOk)}>{step < TOTAL ? "Next" : "Get my guide"}</button>
+          <button className="btn" type="submit" disabled={(step === 16 && !form.firstName.trim()) || (step === 17 && !emailOk) || (step === TOTAL && !cleanPhone(form.mobile))}>{step < TOTAL ? "Next" : "Get my guide"}</button>
         </form>
       )}
       {!(embed && step === 1) && <button className="link back" onClick={() => go(step - 1)}>Back</button>}

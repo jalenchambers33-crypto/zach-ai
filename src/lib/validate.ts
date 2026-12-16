@@ -1,4 +1,5 @@
 import { DATA } from "@/config";
+import { cleanPhone } from "./phone";
 import { cleanWritten, type Choices } from "./scoring";
 
 export interface Submission { choices: Choices; written: string | null; firstName: string; email: string; mobile: string | null; smsConsent: boolean }
@@ -26,13 +27,9 @@ export function validateSubmission(body: unknown): { ok: true; value: Submission
   if (!email) errors.email = "Please enter your email.";
   else if (email.length > 254 || !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) errors.email = "That email doesn't look right.";
 
-  // Mobile is optional. Consent only counts when there is a number to text.
-  let mobile: string | null = null;
-  if (b.mobile != null && b.mobile !== "") {
-    const digits = typeof b.mobile === "string" ? b.mobile.replace(/[\s().-]/g, "") : "invalid";
-    if (digits && !/^\+?\d{7,15}$/.test(digits)) errors.mobile = "That number doesn't look right. Fix it or leave it blank.";
-    else mobile = digits || null;
-  }
-  if (Object.keys(errors).length) return { ok: false, errors };
-  return { ok: true, value: { choices, written, firstName, email, mobile, smsConsent: b.smsConsent === true && mobile !== null } };
+  // The number is required. Agreeing to texts is still their choice.
+  const mobile = cleanPhone(b.mobile);
+  if (!mobile) errors.mobile = typeof b.mobile === "string" && b.mobile.trim() ? "That number doesn't look right. Check it and try again." : "Please enter your mobile number.";
+  if (Object.keys(errors).length || !mobile) return { ok: false, errors };
+  return { ok: true, value: { choices, written, firstName, email, mobile, smsConsent: b.smsConsent === true } };
 }

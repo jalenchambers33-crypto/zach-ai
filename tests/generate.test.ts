@@ -50,8 +50,8 @@ describe("structure check", () => {
     expect(structureCheck(swapped).problems.join()).toContain("out of order");
     expect(structureCheck(s + " Good luck.").problems.join()).toContain("last line");
     expect(structureCheck(s.replace("\n3. ", "\n")).problems.join()).toContain("numbered 1 to 3");
-    expect(structureCheck(s.replace("Day one numbers", `${"word ".repeat(60)}`)).problems.join()).toContain("450 to 620");
-    expect(structureCheck(s.replace(/\n1\. .*/, "\n1. Go.").replace(/\n2\. .*/, "\n2. Go.").replace(/\n3\. .*/, "\n3. Go.").slice(0)).problems.join()).toMatch(/450 to 620|^$/);
+    expect(structureCheck(s.replace("Day one numbers", `${"word ".repeat(80)}`)).problems.join()).toContain("360 to 520");
+    expect(structureCheck(s.replace(/\n1\. .*/, "\n1. Go.").replace(/\n2\. .*/, "\n2. Go.").replace(/\n3\. .*/, "\n3. Go.").slice(0)).problems.join()).toMatch(/360 to 520|^$/);
   });
 });
 
@@ -117,4 +117,11 @@ it("display blocks keep every word", () => {
   const b = blocksFrom(DATA.samples[0]);
   expect(b.filter((x) => x.kind === "heading").map((x) => x.text)).toEqual(DATA.headings);
   expect(b.filter((x) => x.kind === "item")).toHaveLength(3);
+});
+
+it("the guide has three parts, the samples and prompt match, and older guides still show their first heading", () => {
+  expect(DATA.headings).toEqual(["Where I'd start", "Three things to do now", "What BrandBuilt adds"]);
+  for (const s of DATA.samples) expect(SYSTEM_PROMPT).toContain(s);
+  expect([SYSTEM_PROMPT, ...DATA.samples].join()).not.toContain("What I see in your answers");
+  expect(blocksFrom("What I see in your answers\nSam, hi.")[0].kind).toBe("heading");
 });

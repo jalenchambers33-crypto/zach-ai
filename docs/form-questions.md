@@ -145,7 +145,7 @@ _Choose the closest range. There is no wrong answer._
 
 - **First name** (required). Letters only, up to 40 characters.
 - **Email** (required).
-- **Mobile number** (optional).
+- **Mobile number** (required). 10 digits or more, or a + country code and 8 or more. Keep the button off until there is one.
 - **Text message consent checkbox** (optional, unchecked by default). Show it under the mobile field with this text:
 
 > By checking this box, I agree to receive text messages from Zach and the BrandBuilt team (My School Story LLC) at the mobile number I entered. Messages may include my guide, tips and offers. Message frequency varies. Message and data rates may apply. Reply STOP at any time to opt out. Consent is not required to get my guide. See the [PRIVACY POLICY LINK] and [TERMS LINK].
@@ -167,7 +167,7 @@ POST JSON to `https://<zach-ai-address>/api/submit`:
 
 - `choices` maps each question number (1 to 10 and 12 to 15) to the option number picked.
 - `written` is the answer to question 11, or `null` if skipped.
-- `mobile` can be `null` or left out. `smsConsent` only counts when there is a mobile number.
+- `mobile` is required. `smsConsent` is their choice and can be false.
 
 **Success (200):** `{ "id": "...", "token": "..." }`. Send the person to `https://<zach-ai-address>/result/<id>?t=<token>`. That page shows a loading screen, then their guide. The guide is emailed too.
 

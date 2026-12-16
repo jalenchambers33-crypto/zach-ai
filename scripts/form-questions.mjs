@@ -29,7 +29,7 @@ o += `## Part 3: Where to send your guide
 
 - **First name** (required). Letters only, up to 40 characters.
 - **Email** (required).
-- **Mobile number** (optional).
+- **Mobile number** (required). 10 digits or more, or a + country code and 8 or more. Keep the button off until there is one.
 - **Text message consent checkbox** (optional, unchecked by default). Show it under the mobile field with this text:
 
 > ${consent}
@@ -51,7 +51,7 @@ ${code.repeat(3)}
 
 - ${code}choices${code} maps each question number (1 to 10 and 12 to 15) to the option number picked.
 - ${code}written${code} is the answer to question 11, or ${code}null${code} if skipped.
-- ${code}mobile${code} can be ${code}null${code} or left out. ${code}smsConsent${code} only counts when there is a mobile number.
+- ${code}mobile${code} is required. ${code}smsConsent${code} is their choice and can be false.
 
 **Success (200):** ${code}{ "id": "...", "token": "..." }${code}. Send the person to ${code}https://<zach-ai-address>/result/<id>?t=<token>${code}. That page shows a loading screen, then their guide. The guide is emailed too.
 

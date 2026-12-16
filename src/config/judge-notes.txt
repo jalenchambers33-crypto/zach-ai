@@ -3,7 +3,8 @@ The writer was given rules you have not seen. These things were required or allo
 - Explaining a term in plain words the first time it appears, such as ROAS, average order value, angle, concept, hook or above the fold.
 - One concrete way to do each action today, such as where to look, what to write down or where to keep the note.
 - A plain reason why a habit costs money, when it follows from the profile's lesson points, insights, example or actions.
-- Naming the main problem and the second problem, and saying how strongly they show up, such as "It shows up in almost everything you told me" or "The second thing shows up in several answers".
+- The shape of the piece. It goes straight into "Where I'd start", with two or three sentences about the person and then the lesson. There is no separate part that goes over their answers, and that is on purpose. Their facts are in the opening and in the actions.
+- Naming the main problem, and a plain sentence that links what they do to the lesson.
 - One sentence on why starting here fits this person, and one sentence on something they already do right.
 - The whole last section: "I left some things out on purpose", the held_back topics, "Knowing this on paper and running it with real ad spend are two different things", looking over students' stores and reviewing their ads, and the final line.
 - Rewording a lesson point, and using one of Zach's real lines.

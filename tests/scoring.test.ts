@@ -139,11 +139,14 @@ describe("test 7: lead type", () => {
 });
 
 describe("server validation", () => {
-  const good = { choices: { ...base }, written: "", firstName: "Sam", email: "Sam@Example.com ", mobile: "", smsConsent: false };
+  const good = { choices: { ...base }, written: "", firstName: "Sam", email: "Sam@Example.com ", mobile: "5550101234", smsConsent: false };
   const errs = (o: object) => { const v = validateSubmission({ ...good, ...o }); return v.ok ? [] : Object.keys(v.errors).sort(); };
-  it("accepts a lead with no mobile", () => expect(validateSubmission(good)).toMatchObject({ ok: true, value: { email: "sam@example.com", mobile: null, smsConsent: false, written: null } }));
-  it("keeps consent only with a number to text", () => {
-    expect(validateSubmission({ ...good, smsConsent: true })).toMatchObject({ value: { smsConsent: false } });
+  it("needs a real mobile number", () => {
+    for (const mobile of ["", "   ", null, undefined, 5550101234, "12", "555-0101", "0000000000", "555010123x"]) expect(errs({ mobile })).toEqual(["mobile"]);
+    for (const mobile of ["(555) 010-1234", "+1 555 010 1234", "+47 2212 3456"]) expect(errs({ mobile })).toEqual([]);
+  });
+  it("texts stay their choice", () => {
+    expect(validateSubmission(good)).toMatchObject({ value: { smsConsent: false } });
     expect(validateSubmission({ ...good, smsConsent: true, mobile: "(555) 010-1234" })).toMatchObject({ value: { smsConsent: true, mobile: "5550101234" } });
     expect(validateSubmission({ ...good, smsConsent: "yes", mobile: "5550101234" })).toMatchObject({ value: { smsConsent: false } });
   });

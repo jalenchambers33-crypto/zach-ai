@@ -1,4 +1,4 @@
-import { DATA } from "@/config";
+import { BRIEF_DATA, DATA } from "@/config";
 import type { Profile } from "./scoring";
 
 /** Applied to every model output before any check, so the checked text is exactly the shipped text. */
@@ -20,9 +20,9 @@ function amount(s: string): number {
   return /million$/i.test(s) ? n * 1e6 : /(k|thousand)$/i.test(s) ? n * 1e3 : n;
 }
 
-/** Amounts in the example, lesson points, insights and actions. written_answer is deliberately not a source. */
+/** Amounts in the example, lesson points, insights, actions and held_back topics, which the writer has to name. written_answer is deliberately not a source. */
 export function allowedMoney(p: Profile): Set<number> {
-  const sources = [p.example.text, ...p.lesson_points, ...p.insights, ...p.route.actions.flatMap((a) => [a.text, a.why])];
+  const sources = [p.example.text, ...p.lesson_points, ...p.insights, ...p.route.held_back, ...p.route.actions.flatMap((a) => [a.text, a.why])];
   return new Set(sources.flatMap(moneyIn).map(amount));
 }
 
@@ -51,7 +51,7 @@ export function ruleCheck(text: string, profile: Profile): RuleResult {
   return { ok: !problems.size, problems: [...problems], compliance: [...compliance] };
 }
 
-export const MIN_WORDS = 450, MAX_WORDS = 620;
+export const MIN_WORDS = 360, MAX_WORDS = 520;
 export const wordCount = (t: string) => t.split(/\s+/).filter((w) => /[A-Za-z0-9]/.test(w)).length;
 
 export function structureCheck(text: string): { ok: boolean; problems: string[]; words: number } {
@@ -63,13 +63,13 @@ export function structureCheck(text: string): { ok: boolean; problems: string[];
     if (count !== 1) problems.push(`The heading "${h}" must appear once on its own line (found ${count})`);
   });
   const ordered = at.every((x, i) => x >= 0 && (i === 0 || x > at[i - 1]));
-  if (!problems.length && !ordered) problems.push("The four headings are out of order");
+  if (!problems.length && !ordered) problems.push("The headings are out of order");
   if (at[0] !== 0) problems.push("The text must start with the first heading");
   if (lines.at(-1) !== DATA.bridge_line) problems.push(`The last line, on its own line, must be exactly: "${DATA.bridge_line}"`);
   const words = wordCount(text);
   if (words < MIN_WORDS || words > MAX_WORDS) problems.push(`The whole piece is ${words} words and must be ${MIN_WORDS} to ${MAX_WORDS}`);
   if (ordered) {
-    const nums = lines.slice(at[2] + 1, at[3]).flatMap((l) => l.match(/^(\d+)[.)]\s/)?.[1] ?? []);
+    const nums = lines.slice(at[1] + 1, at[2]).flatMap((l) => l.match(/^(\d+)[.)]\s/)?.[1] ?? []);
     if (nums.join() !== "1,2,3") problems.push(`The actions must be numbered 1 to 3 (found ${nums.join(", ") || "none"})`);
   }
   return { ok: !problems.length, problems, words };
@@ -95,10 +95,12 @@ export function maxSimilarity(text: string, others: string[]): number {
 export const SIMILARITY_LIMIT = 0.35;
 
 export type Block = { kind: "heading" | "para"; text: string } | { kind: "item"; num: string; text: string };
+// Guides written before the first part was dropped still have its heading, and their links still open.
+const SHOWN_HEADINGS = new Set([...BRIEF_DATA.headings, ...DATA.headings]);
 /** Splits the checked text for display. The page and the PDF both use this, so they show the same words. */
 export function blocksFrom(text: string): Block[] {
   return text.split("\n").map((l) => l.trim()).filter(Boolean).map((line): Block => {
-    if (DATA.headings.includes(line)) return { kind: "heading", text: line };
+    if (SHOWN_HEADINGS.has(line)) return { kind: "heading", text: line };
     const m = line.match(/^(\d+)[.)]\s+(.*)$/);
     return m ? { kind: "item", num: m[1], text: m[2] } : { kind: "para", text: line };
   });

@@ -48,6 +48,8 @@ interface Knowledge {
   replace_actions: Record<string, Record<string, Partial<Action>>>;
   examples: Example[];
   voice_quotes: string[];
+  headings: string[];
+  samples: string[];
 }
 
 /**
@@ -74,6 +76,9 @@ export function mergeKnowledge(base: Data, k: Knowledge): Data {
   for (const l of letters(k.actions)) d.actions[l].push(...k.actions[l]);
   d.examples.push(...k.examples);
   d.voice_quotes.push(...k.voice_quotes);
+  // The guide no longer has the brief's first part, "What I see in your answers". Zach's samples match, because the writer copies their shape.
+  d.headings = k.headings;
+  d.samples = k.samples;
   return d;
 }
 

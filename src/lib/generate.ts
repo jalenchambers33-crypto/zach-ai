@@ -39,12 +39,12 @@ async function judge(profile: Profile, output: string, model: ModelFn): Promise<
 }
 
 /**
- * Limits the checks enforce but the brief's prompt never tells the writer. Its section ranges add up to as much as 725 words
- * and the check stops at 620, so without this about half of all tries were thrown away for length.
+ * Limits the checks enforce but the brief's prompt never tells the writer. Its section ranges add up to more words
+ * than the check allows, so without this about half of all tries were thrown away for length.
  */
 export function writerLimits(profile: Profile): string {
   const money = [...allowedMoney(profile)].sort((a, b) => a - b).map((n) => `$${n.toLocaleString("en-US")}`);
-  return "LIMITS\nThe whole piece, headings included, is 500 to 580 words. Never go over 600. Stay in the lower half of each section's range.\n" +
+  return "LIMITS\nThe whole piece, headings included, is 400 to 480 words. Never go over 500. Stay in the lower half of each section's range.\n" +
     (money.length ? `The only money amounts you may write are ${money.join(", ")}. Do not write any other amount, including their budget.` : "Do not write any money amount, including their budget.");
 }
 
@@ -70,7 +70,7 @@ export async function generateGuide(profile: Profile, stored: string[], model: M
 
     if (!rule.ok || !structure.ok) {
       a.failedAt = rule.ok ? "structure" : "rule";
-      note = `Your last version had these problems. Fix all of them: ${[...rule.problems, ...structure.problems].join(". ")}.${structure.words > MAX_WORDS ? ` Cut at least ${structure.words - 560} words: drop whole sentences, do not just trim phrases.` : ""}${revise(text)}`;
+      note = `Your last version had these problems. Fix all of them: ${[...rule.problems, ...structure.problems].join(". ")}.${structure.words > MAX_WORDS ? ` Cut at least ${structure.words - 460} words: drop whole sentences, do not just trim phrases.` : ""}${revise(text)}`;
       continue;
     }
     a.judge = await judge(profile, text, model);
