@@ -338,7 +338,7 @@ footer{border-top:1px solid rgba(252,252,252,.07); padding:44px 0 64px}
   if(known){ try{ start = parseInt(window.localStorage.getItem(key), 10); }catch(e){} }
   if(!start || start > now){ start = now; if(known){ try{ window.localStorage.setItem(key, String(start)); }catch(e){} } }
 
-  var stage = "writing", ended = "", shown = 2;
+  var stage = "writing", ended = "", shown = 2, sendingSince = 0;
   function draw(){
     if(ended && ended !== "delayed") return;
     var s = (Date.now() - start) / 1000;
@@ -351,7 +351,12 @@ footer{border-top:1px solid rgba(252,252,252,.07); padding:44px 0 64px}
     if(ended) return;
     var txt = STATES[0][1];
     for(var i=0;i<STATES.length;i++){ if(shown >= STATES[i][0]) txt = STATES[i][1]; }
-    if(stage === "sending") txt = "Your roadmap is written. Sending it to your email now";
+    if(stage === "sending"){
+      /* Kit can be a few minutes late in reporting a send, so the email may land before this page hears about it. */
+      if(!sendingSince) sendingSince = Date.now();
+      txt = Date.now() - sendingSince < 45000 ? "Your roadmap is written. Sending it to your email now"
+        : "Your email is on its way. It could land any minute now";
+    }
     if(stateEl.textContent !== txt) stateEl.textContent = txt;
   }
   function bar(p){

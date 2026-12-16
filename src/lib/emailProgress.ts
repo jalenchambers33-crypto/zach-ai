@@ -23,7 +23,10 @@ export async function emailStage(lead: Lead, save: (p: Partial<Lead>) => Promise
     try {
       const last = (await kit(`subscribers/${lead.kitSubscriberId}/stats`)).subscriber?.stats?.last_sent;
       // Kit's times can be whole seconds, so allow a couple of seconds either way.
-      if (last && Date.parse(last) >= Date.parse(lead.emailStartedAt) - 2_000) await save({ emailSentAt: (sentAt = last) });
+      if (last && Date.parse(last) >= Date.parse(lead.emailStartedAt) - 2_000) {
+        await save({ emailSentAt: (sentAt = last) });
+        console.info(`[lead ${lead.id}] email asked for ${lead.emailStartedAt}, Kit sent it ${last}, seen ${new Date(now).toISOString()}`);
+      }
     } catch (e) { console.warn(`[lead ${lead.id}] email check: ${(e as Error).message}`); } // ask again next time
   }
   if (sentAt) return now - Date.parse(sentAt) >= LANDING_TIME ? "sent" : "sending";
